@@ -52,22 +52,14 @@ Shader "Unlit/SunRays"
             
             fixed4 frag (v2f i) : SV_Target
             {
-                    const bool leftToRight = false;
-                    float slopeSign = (leftToRight ? -1.0 : 1.0);
-                    float slope1 = 5.0 * slopeSign;
-                    float slope2 = 7.0 * slopeSign;	
-                    
                     float2 uv = i.uv;
-                    float bright = 
-                    - sin(uv.y * slope1 + uv.x * 30.0+ _Time.y *3.10) *.2 
-                    - sin(uv.y * slope2 + uv.x * 37.0 + _Time.y *3.10) *.1
-                    - cos(              + uv.x * 2.0 * slopeSign + _Time.y *2.10) *.1 
-                    - sin(              - uv.x * 5.0 * slopeSign + _Time.y * 2.0) * .3;
-                    
-                    float modulate = abs(cos(_Time.y*.1) *.5 + sin(_Time.y * .7)) *.15;
-                    bright *= modulate;
-                    float4 pix = tex2D(_iChannel0,uv);
-                    pix.rgb += clamp(bright / 1.0,0.0,1.0);
+                    float alpha = i.uv.y;
+                    float t = cos(_Time.y);
+                    t = t * 0.5 + 0.5;
+                    float2 bounds = float2(t, 0.75 + t);
+                    alpha = smoothstep(bounds.x, bounds.y, uv.y);
+                    float4 pix = tex2D(_iChannel0, uv);
+                    pix.a = alpha / 2;
                     return pix;
             }
             ENDCG

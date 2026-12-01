@@ -178,7 +178,7 @@ public class MemoryFlashbackController : MonoBehaviour
                     nameText.font = girlFont;
                 }
 
-                dialogueText.fontSize = 31f;
+                dialogueText.fontSize = 40f;
                 dialogueText.fontStyle = FontStyles.Normal;
                 dialogueText.color = new Color32(255, 209, 246, 255);
                 nameText.fontStyle = FontStyles.Normal;
@@ -200,7 +200,7 @@ public class MemoryFlashbackController : MonoBehaviour
                     nameText.font = dadFont;
                 }
 
-                dialogueText.fontSize = 31f;
+                dialogueText.fontSize = 42f;
                 dialogueText.fontStyle = FontStyles.Normal;
                 dialogueText.color = new Color32(136, 176, 192, 255);
                 nameText.fontStyle = FontStyles.Normal;
@@ -213,7 +213,7 @@ public class MemoryFlashbackController : MonoBehaviour
                     dialogueText.font = narrationFont;
                 }
 
-                dialogueText.fontSize = 31f;
+                dialogueText.fontSize = 46f;
                 dialogueText.fontStyle = FontStyles.Normal;
                 dialogueText.color = Color.white;
                 break;
@@ -224,7 +224,7 @@ public class MemoryFlashbackController : MonoBehaviour
                     dialogueText.font = narrationFont;
                 }
 
-                dialogueText.fontSize = 31f;
+                dialogueText.fontSize = 46f;
                 dialogueText.fontStyle = FontStyles.Normal;
                 dialogueText.color = new Color32(255, 70, 70, 255);
                 break;

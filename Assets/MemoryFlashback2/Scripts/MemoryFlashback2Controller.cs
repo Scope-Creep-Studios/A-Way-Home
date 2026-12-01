@@ -182,7 +182,7 @@ public class MemoryFlashback2Controller : MonoBehaviour
                     nameText.font = dadFont;
                 }
 
-                dialogueText.fontSize = 31f;
+                dialogueText.fontSize = 46f;
                 dialogueText.color = new Color32(184, 215, 227, 255);
                 break;
 
@@ -193,7 +193,7 @@ public class MemoryFlashback2Controller : MonoBehaviour
                     nameText.font = momFont;
                 }
 
-                dialogueText.fontSize = 31f;
+                dialogueText.fontSize = 46f;
                 dialogueText.color = new Color32(201, 167, 232, 255);
                 break;
 
@@ -204,7 +204,7 @@ public class MemoryFlashback2Controller : MonoBehaviour
                     nameText.font = narrationFont;
                 }
 
-                dialogueText.fontSize = 31f;
+                dialogueText.fontSize = 32f;
                 dialogueText.fontStyle = FontStyles.Italic;
                 dialogueText.color = Color.white;
                 break;
@@ -215,7 +215,7 @@ public class MemoryFlashback2Controller : MonoBehaviour
                     dialogueText.font = narrationFont;
                 }
 
-                dialogueText.fontSize = 31f;
+                dialogueText.fontSize = 46f;
                 dialogueText.color = Color.white;
                 break;
 
@@ -225,7 +225,7 @@ public class MemoryFlashback2Controller : MonoBehaviour
                     dialogueText.font = narrationFont;
                 }
 
-                dialogueText.fontSize = 31f;
+                dialogueText.fontSize = 46f;
                 dialogueText.color = new Color32(226, 74, 74, 255);
                 break;
 
