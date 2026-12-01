@@ -21,6 +21,7 @@ public class CharacterSwap : MonoBehaviour
     [SerializeField] private float _returnTime = 0.25f;
 
     [Header("Toss (prototype)")]
+    [SerializeField] private bool disbaleToss;
     [SerializeField] private float _tossRange = 3f;
     [SerializeField] private float _tossTime = 0.35f;
     [SerializeField] private float _tossArc = 0.6f;
@@ -102,7 +103,7 @@ public class CharacterSwap : MonoBehaviour
     }
 
     public bool CanToss =>
-        _hasGhost && !_inTransit && _active == _girl &&
+        !disbaleToss && _hasGhost && !_inTransit && _active == _girl &&
         Time.frameCount != _controlChangedFrame &&
         !InputBlocker.Blocked &&
         ((_ghost.State == CharState.Platform && _chainCount < _maxPlatformsPerTrip) ||
