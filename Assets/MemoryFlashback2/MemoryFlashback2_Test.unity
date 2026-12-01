@@ -175,6 +175,18 @@ PrefabInstance:
       value: MemoryFlashback2Root
       objectReference: {fileID: 0}
     - target: {fileID: 7146289673130679943, guid: f10383835c87e204cb8ce8da67f5b8ff, type: 3}
+      propertyPath: dadFont
+      value: 
+      objectReference: {fileID: 11400000, guid: f5c87774ca21338499c5bcab4f98b5a8, type: 2}
+    - target: {fileID: 7146289673130679943, guid: f10383835c87e204cb8ce8da67f5b8ff, type: 3}
+      propertyPath: momFont
+      value: 
+      objectReference: {fileID: 11400000, guid: f5c87774ca21338499c5bcab4f98b5a8, type: 2}
+    - target: {fileID: 7146289673130679943, guid: f10383835c87e204cb8ce8da67f5b8ff, type: 3}
+      propertyPath: narrationFont
+      value: 
+      objectReference: {fileID: 11400000, guid: f5c87774ca21338499c5bcab4f98b5a8, type: 2}
+    - target: {fileID: 7146289673130679943, guid: f10383835c87e204cb8ce8da67f5b8ff, type: 3}
       propertyPath: cutsceneMuffle
       value: 
       objectReference: {fileID: 1979438724}
