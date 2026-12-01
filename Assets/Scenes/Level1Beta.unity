@@ -41742,12 +41742,13 @@ MonoBehaviour:
   _deployOffset: {x: 1.4, y: 0}
   _orb: {fileID: 1949841688}
   _returnTime: 0.25
+  disbaleToss: 1
   _tossRange: 5
   _tossTime: 0.9
   _tossArc: 0.6
   _maxPlatformsPerTrip: 100
   _requireInitialPlatform: 1
-  _startsWithGhost: 1
+  _startsWithGhost: 0
   GhostJoined:
     m_PersistentCalls:
       m_Calls: []
@@ -42033,6 +42034,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerDesync: 1
+  timerOffset: 1
 --- !u!212 &423899631
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -42266,6 +42268,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerDesync: 1
+  timerOffset: 1
 --- !u!212 &442507950
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -42349,6 +42352,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerDesync: 1.5
+  timerOffset: 1
 --- !u!212 &445189223
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -43329,6 +43333,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerDesync: 2
+  timerOffset: 1
 --- !u!212 &528662373
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -44255,6 +44260,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerDesync: 1
+  timerOffset: 1
 --- !u!212 &729120823
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -46199,6 +46205,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerDesync: 0
+  timerOffset: 1
 --- !u!212 &999462122
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -46359,6 +46366,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerDesync: 3
+  timerOffset: 1
 --- !u!212 &1022858813
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -47147,6 +47155,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerDesync: 0
+  timerOffset: 1
 --- !u!212 &1236677604
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -47847,6 +47856,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerDesync: 1
+  timerOffset: 1
 --- !u!212 &1424905108
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -48622,6 +48632,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerDesync: 0
+  timerOffset: 1
 --- !u!212 &1518540110
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -49427,11 +49438,13 @@ MonoBehaviour:
   spiritDialogueBox: {fileID: 1532458993}
   dialogueText: {fileID: 891665058}
   dialogueTextGhost: {fileID: 333228832}
+  continueText: {fileID: 0}
   girl: {fileID: 1895894734}
   ghost: {fileID: 880117461}
   GirlFont: {fileID: 11400000, guid: f5c87774ca21338499c5bcab4f98b5a8, type: 2}
   GhostFont: {fileID: 11400000, guid: f5c87774ca21338499c5bcab4f98b5a8, type: 2}
   dialogueMuffler: {fileID: 1693431139}
+  darknessArea: {fileID: 0}
 --- !u!114 &1636167365
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -50551,6 +50564,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerDesync: 1
+  timerOffset: 1
 --- !u!212 &1746720813
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -50649,6 +50663,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerDesync: 2
+  timerOffset: 1
 --- !u!212 &1765803039
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -51187,6 +51202,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerDesync: 1
+  timerOffset: 1
 --- !u!212 &1886529080
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -52781,6 +52797,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerDesync: 0
+  timerOffset: 1
 --- !u!212 &2086122382
 SpriteRenderer:
   m_ObjectHideFlags: 0
