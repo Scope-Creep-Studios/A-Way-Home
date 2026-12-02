@@ -279,10 +279,38 @@ PrefabInstance:
       propertyPath: m_Name
       value: MemoryFlashbackRoot
       objectReference: {fileID: 0}
+    - target: {fileID: 3024145076296108637, guid: 9b5eea6e7ee213d4680b09c030e59925, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 166
+      objectReference: {fileID: 0}
+    - target: {fileID: 4851073853788186642, guid: 9b5eea6e7ee213d4680b09c030e59925, type: 3}
+      propertyPath: dadFont
+      value: 
+      objectReference: {fileID: 11400000, guid: f5c87774ca21338499c5bcab4f98b5a8, type: 2}
+    - target: {fileID: 4851073853788186642, guid: 9b5eea6e7ee213d4680b09c030e59925, type: 3}
+      propertyPath: narrationFont
+      value: 
+      objectReference: {fileID: 11400000, guid: f5c87774ca21338499c5bcab4f98b5a8, type: 2}
     - target: {fileID: 4851073853788186642, guid: 9b5eea6e7ee213d4680b09c030e59925, type: 3}
       propertyPath: cutsceneMuffle
       value: 
       objectReference: {fileID: 1563307868}
+    - target: {fileID: 6710543732836545446, guid: 9b5eea6e7ee213d4680b09c030e59925, type: 3}
+      propertyPath: m_UiScaleMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6710543732836545446, guid: 9b5eea6e7ee213d4680b09c030e59925, type: 3}
+      propertyPath: m_MatchWidthOrHeight
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 6710543732836545446, guid: 9b5eea6e7ee213d4680b09c030e59925, type: 3}
+      propertyPath: m_ReferenceResolution.x
+      value: 1280
+      objectReference: {fileID: 0}
+    - target: {fileID: 6710543732836545446, guid: 9b5eea6e7ee213d4680b09c030e59925, type: 3}
+      propertyPath: m_ReferenceResolution.y
+      value: 1080
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

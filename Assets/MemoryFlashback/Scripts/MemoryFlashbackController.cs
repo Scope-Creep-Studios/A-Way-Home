@@ -200,7 +200,7 @@ public class MemoryFlashbackController : MonoBehaviour
                     nameText.font = dadFont;
                 }
 
-                dialogueText.fontSize = 42f;
+                dialogueText.fontSize = 38f;
                 dialogueText.fontStyle = FontStyles.Normal;
                 dialogueText.color = new Color32(136, 176, 192, 255);
                 nameText.fontStyle = FontStyles.Normal;

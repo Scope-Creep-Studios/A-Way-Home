@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: SunRay3Material
-  m_Shader: {fileID: 4800000, guid: ed090d0931efe4842bf6abe8f7ed6d6e, type: 3}
+  m_Shader: {fileID: 4800000, guid: e523b60fe1010784dbb448b94d74388e, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []

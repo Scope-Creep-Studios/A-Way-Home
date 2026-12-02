@@ -10,6 +10,7 @@ public class PlatformAbility : MonoBehaviour
     [Tooltip("Add the girl's layer here so she cant be trapped inside the platform.")]
     [SerializeField] private LayerMask _blockedby;
     [SerializeField] private GameObject _spiritPlatformUI;
+    [SerializeField] private float _Level;
     [SerializeField] private float _nudgeStep = 0.05f;
 
     public event Action Ended;
@@ -41,22 +42,46 @@ public class PlatformAbility : MonoBehaviour
         }
         else if (_character.State == CharState.Platform)
         {
-            _spiritPlatformUI.transform.localScale = new Vector3(_timeLeft * 2,0.3f,1f);
-            _spiritPlatformUI.transform.localPosition = new Vector3(_timeLeft - 6.42f, 5.73f, 0.5f);
-            _timeLeft -= Time.deltaTime;
-            if(_timeLeft >= 1.19f && _timeLeft <=1.2f )
+            if(_Level == 1)
             {
-                AudioController.Instance.ForcePlay(SoundCategory.Ghost,3);
+                _spiritPlatformUI.transform.localScale = new Vector3(_timeLeft,0.3f,1f);
+                _spiritPlatformUI.transform.localPosition = new Vector3((_timeLeft * 0.5f) - 6.42f, 5.73f, 0.5f);
+                _timeLeft -= Time.deltaTime;
+                if(_timeLeft >= 1.19f && _timeLeft <=1.2f )
+                {
+                    AudioController.Instance.ForcePlay(SoundCategory.Ghost,3);
+                }
+                if (_timeLeft <= 0f) EndPlatform();
             }
-            if (_timeLeft <= 0f) EndPlatform();
+            else
+            {
+                _spiritPlatformUI.transform.localScale = new Vector3(_timeLeft * 2f,0.3f,1f);
+                _spiritPlatformUI.transform.localPosition = new Vector3(_timeLeft - 6.42f, 5.73f, 0.5f);
+                _timeLeft -= Time.deltaTime;
+                if(_timeLeft >= 1.19f && _timeLeft <=1.2f )
+                {
+                    AudioController.Instance.ForcePlay(SoundCategory.Ghost,3);
+                }
+                if (_timeLeft <= 0f) EndPlatform();
+            }
+
         }
     }
 
     public void EndPlatform()
     {
         if (_character.State != CharState.Platform) return;
-        _spiritPlatformUI.transform.localScale = new Vector3(_lifetime * 2,0.3f,1f);
-        _spiritPlatformUI.transform.localPosition = new Vector3(_lifetime - 6.42f, 5.73f, 0.5f);
+        if(_Level == 1)
+        {
+            _spiritPlatformUI.transform.localScale = new Vector3(_lifetime,0.3f,1f);
+            _spiritPlatformUI.transform.localPosition = new Vector3(_lifetime * 0.5f - 6.42f, 5.73f, 0.5f);
+        }
+        else
+        {
+            _spiritPlatformUI.transform.localScale = new Vector3(_lifetime * 2,0.3f,1f);
+            _spiritPlatformUI.transform.localPosition = new Vector3(_lifetime - 6.42f, 5.73f, 0.5f);
+        }
+
 
         if (Ended != null) Ended.Invoke();
         else _character.Enter(CharState.Following);

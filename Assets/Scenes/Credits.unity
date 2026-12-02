@@ -1609,6 +1609,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerDesync: 1
+  timerOffset: 1
 --- !u!212 &466083708
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -1629,7 +1630,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: 43b9afd3f5b96764abfc8d750dff01a7, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1869,9 +1870,14 @@ MonoBehaviour:
       m_Calls: []
   m_text: 'Programmers
 
-    Junyi Yi
+    Junyi Li
 
-    Danish Mansoor'
+    Danish Mansoor
+
+    Austin Gwartney
+
+    Howe
+    Zhu'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: f5c87774ca21338499c5bcab4f98b5a8, type: 2}
   m_sharedMaterial: {fileID: -3350355341010591426, guid: f5c87774ca21338499c5bcab4f98b5a8, type: 2}
@@ -1934,7 +1940,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -7.083349, y: -0.13024688, z: -6.624054, w: -4.798391}
+  m_margin: {x: -7.083349, y: -0.13024688, z: -6.624054, w: -7.345526}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   _SortingLayer: 0
@@ -2909,6 +2915,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerDesync: 1.5
+  timerOffset: 0.3
 --- !u!212 &746425552
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -2929,7 +2936,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: 9460f130640496a4383b2d00ac5174a2, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -3516,6 +3523,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerDesync: 0
+  timerOffset: 0.7
 --- !u!212 &1112749494
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -3536,7 +3544,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: f0eb2d4011b61b249b34dad3202bea29, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -3814,6 +3822,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerDesync: 0
+  timerOffset: 0.3
 --- !u!212 &1226908513
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -3834,7 +3843,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: 9460f130640496a4383b2d00ac5174a2, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -3912,6 +3921,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerDesync: 1
+  timerOffset: 1
 --- !u!212 &1239766017
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -3932,7 +3942,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: 43b9afd3f5b96764abfc8d750dff01a7, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -4644,6 +4654,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerDesync: 1.5
+  timerOffset: 0.3
 --- !u!212 &1388431353
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -4664,7 +4675,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: 9460f130640496a4383b2d00ac5174a2, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -4742,6 +4753,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerDesync: 1.5
+  timerOffset: 0.7
 --- !u!212 &1397050846
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -4762,7 +4774,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: f0eb2d4011b61b249b34dad3202bea29, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -4859,8 +4871,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 25.63
-  m_fontSizeBase: 25.63
+  m_fontSize: 28
+  m_fontSizeBase: 28
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -4962,7 +4974,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 438.7, y: -22.2}
+  m_AnchoredPosition: {x: 434.5, y: -18.4}
   m_SizeDelta: {x: 20, y: 4.3078}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1529126002
@@ -4996,6 +5008,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerDesync: 2
+  timerOffset: 0.3
 --- !u!212 &1529126004
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -5016,7 +5029,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: 9460f130640496a4383b2d00ac5174a2, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -5140,13 +5153,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1545345840}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0.22146341, w: 0.9751687}
-  m_LocalPosition: {x: 383.5, y: -20.8, z: -3}
+  m_LocalRotation: {x: 0, y: 0, z: 0.35836798, w: 0.93358046}
+  m_LocalPosition: {x: 383.8, y: -18.1, z: -3}
   m_LocalScale: {x: 10, y: 10, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 25.59}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 42}
 --- !u!1 &1597571873
 GameObject:
   m_ObjectHideFlags: 0
@@ -5970,6 +5983,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerDesync: 0
+  timerOffset: 1
 --- !u!212 &1879911552
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -6367,6 +6381,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerDesync: 1.5
+  timerOffset: 0.7
 --- !u!212 &2010706534
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -6387,7 +6402,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: f0eb2d4011b61b249b34dad3202bea29, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -6550,6 +6565,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerDesync: 2
+  timerOffset: 0.7
 --- !u!212 &2052477827
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -6570,7 +6586,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: f0eb2d4011b61b249b34dad3202bea29, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -6648,6 +6664,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerDesync: 1
+  timerOffset: 0.3
 --- !u!212 &2058649402
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -6668,7 +6685,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  - {fileID: 2100000, guid: 9460f130640496a4383b2d00ac5174a2, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0

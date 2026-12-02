@@ -30,14 +30,14 @@ public class SunRay : MonoBehaviour
             timer = 0f;
             currZPosition = currZPosition = transform.position.z;
         }
-        if(currZPosition == 0f) {
+        if(currZPosition == 0.5f) {
             nextZPosition = 1.5f;
         }
         else if(currZPosition == 1.5f) {
             nextZPosition = 2.5f;
         }
         else if(currZPosition == 2.5f) {
-            nextZPosition = 0f;
+            nextZPosition = 0.5f;
         }
         timer += 1f * Time.deltaTime;
     }
