@@ -55,9 +55,9 @@ MonoBehaviour:
   bg02Bedroom: {fileID: 0}
   bg03EntranceHall: {fileID: 0}
   girlFont: {fileID: 11400000, guid: f5c87774ca21338499c5bcab4f98b5a8, type: 2}
-  dadFont: {fileID: 11400000, guid: 5302535af1044152a457ed104f1f4b91, type: 2}
-  momFont: {fileID: 11400000, guid: 5302535af1044152a457ed104f1f4b91, type: 2}
-  narrationFont: {fileID: 11400000, guid: 5302535af1044152a457ed104f1f4b91, type: 2}
+  dadFont: {fileID: 11400000, guid: f5c87774ca21338499c5bcab4f98b5a8, type: 2}
+  momFont: {fileID: 11400000, guid: f5c87774ca21338499c5bcab4f98b5a8, type: 2}
+  narrationFont: {fileID: 11400000, guid: f5c87774ca21338499c5bcab4f98b5a8, type: 2}
   cutsceneMuffle: {fileID: 0}
 --- !u!1 &744658375465164471
 GameObject:

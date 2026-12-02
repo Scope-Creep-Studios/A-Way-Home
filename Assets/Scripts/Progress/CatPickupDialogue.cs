@@ -2,6 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using UnityEngine.Events;
 
 public class CatPickupDialogue : MonoBehaviour
 {
@@ -14,7 +15,12 @@ public class CatPickupDialogue : MonoBehaviour
     [SerializeField]
     private BoxCollider2D boxCollider;
 
+    [SerializeField]
+    private GameObject catPNG;
+
     private bool playerNearby = false;
+
+    public UnityEvent Interacted;
 
     private void Start()
     {
@@ -30,6 +36,8 @@ public class CatPickupDialogue : MonoBehaviour
             DialogueSystem.DialogueEntry[] dialogue = dialogueSystem.GetDialogue("Item", "CollectibleCat", "Level1");
             narrativeUI.ShowNarrative(dialogue);
             boxCollider.enabled = false;
+            Interacted?.Invoke();
+            catPNG.SetActive(false);
         }
     }
 

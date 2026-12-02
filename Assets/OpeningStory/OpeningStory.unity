@@ -156,7 +156,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 397, y: 86}
+  m_AnchoredPosition: {x: 342, y: 86}
   m_SizeDelta: {x: 584.3759, y: 703.11}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &599584034
@@ -253,7 +253,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -12.399414, y: 0, z: 0, w: 0}
+  m_margin: {x: -12.399414, y: 137.75659, z: 49.059753, w: -44.393127}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -442,14 +442,14 @@ RectTransform:
   m_GameObject: {fileID: 1573550225}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
+  m_LocalScale: {x: 0.94, y: 0.94, z: 0.94}
+  m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 2041376298}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 16.456055}
+  m_AnchoredPosition: {x: 0, y: -21}
   m_SizeDelta: {x: 244.5645, y: 32.912}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1573550227
@@ -524,8 +524,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -420, y: 41}
-  m_SizeDelta: {x: 666.2312, y: 728.2274}
+  m_AnchoredPosition: {x: -332, y: -1}
+  m_SizeDelta: {x: 518.4, y: 580.9}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1581665490
 MonoBehaviour:
@@ -745,20 +745,20 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 9929a77d67b9147ffa190a20373fc658, type: 3}
   pageContentGroup: {fileID: 2118384998}
   storyPages:
-  - 'A family of three lived in an old house at the top of a hill. On the refrigerator
-    door hung a calendar that never stayed the same for long.
+  - 'A family of three lived in an old house at the top of a hill.
 
 
-    The girl''s father
-    was often gone before she woke, and her mother was often busy until well after
-    dark. Getting all three of them around the same table, or out of the house together,
-    it always took planning. They had to choose a day in advance and circle the date
-    in bright red.
+    The girl''s
+    father was often gone before she woke, and her mother was often busy until well
+    after dark. Getting all three of them around the same table, or out of the house
+    together, it always took planning. They had to choose a day in advance and circle
+    the date in bright red.
 
 
-    But those circles rarely survived until the day itself.
-    Work came up. Plans changed. Sooner or later, the date would be crossed out and
-    the promise carried over to the following week in a different color of ink.'
+    But those circles rarely survived until the day
+    itself. Work came up. Plans changed. Sooner or later, the date would be crossed
+    out and the promise carried over to the following week in a different color of
+    ink.'
   - 'The girl had argued with her parents about it more times than she could count.
     At first, she only asked why. Later, the questions became arguments. After enough
     broken plans, she stopped looking at the date altogether. And yet, whenever a
@@ -780,59 +780,16 @@ MonoBehaviour:
 
     No
     one mentioned the red circle on the calendar.'
-  - 'Before hurrying upstairs to deal with the rainwater seeping in around the windows,
+  - "Before hurrying upstairs to deal with the rainwater seeping in around the windows,
     her mother told her to finish her cocoa, wash the cup, and head back to her room
     early. The girl stared at the ring of undissolved brown powder at the bottom
     of the cup. She could already see tomorrow morning, everyone leaving as usual,
-    the red circle crossed out and moved to the next empty square.
-
-
-    She did
-    not wash the cup.
-
-
-    She shouldered the backpack she had packed that morning
-    and slipped out through the kitchen''s back door and into the rain. She never
-    meant to be gone long. She would hide at the old lookout in the woods behind
-    the house. It was close to home, and on clear days, she could see their own roof
-    from the railing.
-
-
-    When her mother found her room empty, when her father
-    finally came home, they would follow the mountain road and come looking for her.
-
-
-    She
-    only wanted to know that they would.'
-  - 'But the mountain road had changed since morning. Muddy water washed over the
-    soles of her shoes. Stone steps faded in and out behind a pale gray curtain of
-    rain. The roadside ditches had overflowed, sweeping dead leaves downhill.
-
-
-    The
-    girl began to regret leaving, but still could not make herself turn back. Not
-    yet.
-
-
-    Just a little farther. She would stop when she reached the lookout.
-
-
-    That
-    was what she told herself.
-
-
-    Then she heard the sound of rushing water farther
-    up the road.
-
-
-    But there had never been a river up there.
-
-
-    A torrent
-    choked with stones and broken branches tore through the trees and swallowed the
-    road in an instant. Icy water forced its way into her mouth and nose. The sky
-    and the dark shapes of the trees traded places again and again. Before she could
-    even loosen her grip on the backpack strap, everything went black.'
+    the red circle crossed out and moved to the next empty square.\n\nShe did not
+    wash the cup.\n\nShe shouldered the backpack she had packed that morning and
+    slipped out through the kitchen's back door and into the rain. She never meant
+    to be gone long. \n\nWhen her mother found her room empty, when her father finally
+    came home, they would follow the mountain road and come looking for her.\n\nShe
+    only wanted to know that they would."
   typingSpeed: 0.04
   fadeDuration: 0.6
   cutsceneMuffle: {fileID: 1057284389}
@@ -902,7 +859,7 @@ MonoBehaviour:
   m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 1920, y: 1080}
+  m_ReferenceResolution: {x: 1280, y: 1080}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0.5
   m_PhysicalUnit: 3
@@ -920,7 +877,7 @@ Canvas:
   m_Enabled: 1
   serializedVersion: 3
   m_RenderMode: 0
-  m_Camera: {fileID: 0}
+  m_Camera: {fileID: 1695557787}
   m_PlaneDistance: 100
   m_PixelPerfect: 0
   m_ReceivesEvents: 1

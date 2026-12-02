@@ -55,8 +55,8 @@ Shader "Unlit/SunRays"
                     float2 uv = i.uv;
                     float alpha = i.uv.y;
                     float t = cos(_Time.y);
-                    t = t * 0.5 + 0.5;
-                    float2 bounds = float2(t, 0.75 + t);
+                    t = t * 0.4 + 0.5;
+                    float2 bounds = float2(t, 1 + t);
                     alpha = smoothstep(bounds.x, bounds.y, uv.y);
                     float4 pix = tex2D(_iChannel0, uv);
                     pix.a = alpha / 2;
