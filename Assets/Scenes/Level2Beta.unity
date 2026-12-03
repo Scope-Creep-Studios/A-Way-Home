@@ -1281,6 +1281,14 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 6100821427726327579, guid: 535559ffc81ea7749b130032bcaba43f, type: 3}
+      propertyPath: m_Volume
+      value: 0.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 6295976528818532304, guid: 535559ffc81ea7749b130032bcaba43f, type: 3}
+      propertyPath: smoothTime
+      value: 0.3
+      objectReference: {fileID: 0}
     - target: {fileID: 7052928728297398897, guid: 535559ffc81ea7749b130032bcaba43f, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -1349,6 +1357,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AudioController
       objectReference: {fileID: 0}
+    - target: {fileID: 8790784968804400291, guid: 535559ffc81ea7749b130032bcaba43f, type: 3}
+      propertyPath: clips.Array.data[0]
+      value: 
+      objectReference: {fileID: 8300000, guid: 2c549f701da98d947925293b737f27b3, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -26995,6 +27007,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8832553692280162155, guid: f0c2700bcb46dcb43ba12fa201f82b24, type: 3}
+      propertyPath: CheckPointMuffle
+      value: 
+      objectReference: {fileID: 88130367}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -45220,6 +45236,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8832553692280162155, guid: f0c2700bcb46dcb43ba12fa201f82b24, type: 3}
+      propertyPath: CheckPointMuffle
+      value: 
+      objectReference: {fileID: 88130367}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -46848,6 +46868,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8832553692280162155, guid: f0c2700bcb46dcb43ba12fa201f82b24, type: 3}
+      propertyPath: CheckPointMuffle
+      value: 
+      objectReference: {fileID: 88130367}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
