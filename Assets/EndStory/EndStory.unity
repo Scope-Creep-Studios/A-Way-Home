@@ -263,6 +263,57 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 599584032}
   m_CullTransparentMesh: 1
+--- !u!1 &874340980
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 874340981}
+  - component: {fileID: 874340982}
+  m_Layer: 5
+  m_Name: LeftImageViewport
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &874340981
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 874340980}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1581665489}
+  m_Father: {fileID: 2041376298}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -403, y: 6}
+  m_SizeDelta: {x: 518.4, y: 580.9}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &874340982
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 874340980}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3312d7739989d2b4e91e6319e9a96d76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Padding: {x: 0, y: 0, z: 0, w: 0}
+  m_Softness: {x: 20, y: 20}
 --- !u!1001 &898176405
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -359,6 +410,81 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: acaff365423ffa94c8e7751e646b0d91, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!1 &1093021687
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1093021688}
+  - component: {fileID: 1093021689}
+  - component: {fileID: 1093021690}
+  m_Layer: 5
+  m_Name: PageAnimationImage
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1093021688
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1093021687}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1.2, y: 1.2066411, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2041376298}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 2, y: -17}
+  m_SizeDelta: {x: 1692, y: 855.3658}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!222 &1093021689
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1093021687}
+  m_CullTransparentMesh: 1
+--- !u!114 &1093021690
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1093021687}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 0.72156864}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 5e7071e2e56304f91905ea14db87ecd0, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
 --- !u!1 &1552291378
 GameObject:
   m_ObjectHideFlags: 0
@@ -484,7 +610,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: b3bf24741637e4b15b2f0566ee49b83c, type: 3}
+  m_Sprite: {fileID: 21300000, guid: f647912ba7a1f4a77a5e99de239b2efd, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -532,12 +658,12 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 2118384997}
+  m_Father: {fileID: 874340981}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -404, y: -2}
-  m_SizeDelta: {x: 622.2, y: 721}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: -2, y: -5}
+  m_SizeDelta: {x: 0.4000244, y: -0.099975586}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1581665490
 MonoBehaviour:
@@ -551,7 +677,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 2100000, guid: b24fd7be39c864429b00b7526d513dc1, type: 2}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
@@ -746,10 +872,14 @@ MonoBehaviour:
   rightPageText: {fileID: 599584034}
   pageIllustration: {fileID: 1581665490}
   pageImages:
+  - {fileID: 21300000, guid: 3290b8a101425443681ceba63e99ceb6, type: 3}
   - {fileID: 21300000, guid: 9929a77d67b9147ffa190a20373fc658, type: 3}
   - {fileID: 21300000, guid: 888595280b8774a8d9c64cfd41ea02ff, type: 3}
   pageContentGroup: {fileID: 2118384998}
+  illustrationGroup: {fileID: 2118384998}
+  softEdgeMaterial: {fileID: 2100000, guid: b24fd7be39c864429b00b7526d513dc1, type: 2}
   storyPages:
+  - The journey was over...
   - 'The faint light in the ring guided her all the way to the old house. At the
     front door, it flickered out in her palm.
 
@@ -777,7 +907,23 @@ MonoBehaviour:
     The sunlight was warm and bright that day. On
     the windowsill, they basked in it side by side...'
   typingSpeed: 0.04
-  fadeDuration: 0.6
+  pageAnimationImage: {fileID: 1093021690}
+  flipPageFrames:
+  - {fileID: 21300000, guid: 5e7071e2e56304f91905ea14db87ecd0, type: 3}
+  - {fileID: 21300000, guid: 61df9ee82fc53421db287510b8059d4c, type: 3}
+  - {fileID: 21300000, guid: 7cd6599a715ba4bc38d57db09e5c8f9a, type: 3}
+  - {fileID: 21300000, guid: f58937b8fcb9f49d39a5fb94daef92a0, type: 3}
+  - {fileID: 21300000, guid: 05d4a0e7910df438eb4a0545cfe6bccf, type: 3}
+  closeBookFrames:
+  - {fileID: 21300000, guid: f647912ba7a1f4a77a5e99de239b2efd, type: 3}
+  - {fileID: 21300000, guid: bf5c05f7d262847258a40a207de03276, type: 3}
+  - {fileID: 21300000, guid: 28e24bdd17b3c48a1b2c547d40b8296f, type: 3}
+  - {fileID: 21300000, guid: 86570d214a4e34bf19b4c9aa89dab79a, type: 3}
+  - {fileID: 21300000, guid: 4fb685316ca5e4fb990ebe2a50c6452c, type: 3}
+  animationFPS: 10
+  journalPageImage: {fileID: 1573550227}
+  imageViewport: {fileID: 874340981}
+  shrinkDuration: 2
   cutsceneMuffle: {fileID: 898176406}
 --- !u!4 &2037779542
 Transform:
@@ -888,7 +1034,9 @@ RectTransform:
   m_LocalScale: {x: 0, y: 0, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 1093021688}
   - {fileID: 1573550226}
+  - {fileID: 874340981}
   - {fileID: 2118384997}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -926,7 +1074,6 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1581665489}
   - {fileID: 599584033}
   m_Father: {fileID: 2041376298}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
