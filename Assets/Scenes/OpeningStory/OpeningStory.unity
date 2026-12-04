@@ -156,7 +156,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 342, y: 86}
+  m_AnchoredPosition: {x: 326, y: 86}
   m_SizeDelta: {x: 584.3759, y: 703.11}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &599584034
@@ -179,18 +179,15 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "It is a truth universally acknowledged, that a single man in possession
-    of a good fortune, must be in want of a wife.\n\nHowever little known the feelings
-    or views of such a man may be on his first entering a neighbourhood, this truth
-    is so well fixed in the minds of the surrounding families, that he is considered
-    the rightful property of some one or other of their daughters.\n\n\u201CMy dear
-    Mr. Bennet,\u201D said his lady to him one day, \u201Chave you heard that Netherfield
-    Park is let at last?\u201D\n\nMr. Bennet replied that he had not.\n\u201CBut
-    it is,\u201D returned she; \u201Cfor Mrs. Long has just been here, and she told
-    me all about it.\u201D\n\nMr. Bennet made no answer.\n\n\u201CDo you not want
-    to know who has taken it?\u201D cried his wife impatiently.\n\n\u201CYou want
-    to tell me, and I have no objection to hearing it.\u201D\n\nThis was invitation
-    enough."
+  m_text: 'In the old house on the hill, a backpack and a pair of canvas sneakers
+    waited from dawn until dark.
+
+
+    They had stood ready by the door all day.
+    Outside, the rain only fell harder. The one who had promised her a day out still
+    had not come home.
+
+'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: f5c87774ca21338499c5bcab4f98b5a8, type: 2}
   m_sharedMaterial: {fileID: -3350355341010591426, guid: f5c87774ca21338499c5bcab4f98b5a8, type: 2}
@@ -217,8 +214,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 26
-  m_fontSizeBase: 26
+  m_fontSize: 32
+  m_fontSizeBase: 32
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -253,7 +250,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -12.399414, y: 137.75659, z: 49.059753, w: -44.393127}
+  m_margin: {x: -12.399414, y: 137.75659, z: 49.059753, w: -27.986542}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -472,7 +469,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: b3bf24741637e4b15b2f0566ee49b83c, type: 3}
+  m_Sprite: {fileID: 21300000, guid: f647912ba7a1f4a77a5e99de239b2efd, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -520,12 +517,12 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 2118384997}
+  m_Father: {fileID: 1730692658}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -332, y: -1}
-  m_SizeDelta: {x: 518.4, y: 580.9}
+  m_AnchoredPosition: {x: -3, y: -1}
+  m_SizeDelta: {x: 518, y: 580}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1581665490
 MonoBehaviour:
@@ -539,7 +536,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_Material: {fileID: 0}
+  m_Material: {fileID: 2100000, guid: b24fd7be39c864429b00b7526d513dc1, type: 2}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
@@ -702,11 +699,137 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1730692657
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1730692658}
+  - component: {fileID: 1730692659}
+  m_Layer: 5
+  m_Name: LeftImageViewport
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1730692658
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1730692657}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1581665489}
+  m_Father: {fileID: 2118384997}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -329, y: -1}
+  m_SizeDelta: {x: 518.4, y: 580.9}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1730692659
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1730692657}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3312d7739989d2b4e91e6319e9a96d76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Padding: {x: 0, y: 0, z: 0, w: 0}
+  m_Softness: {x: 20, y: 20}
 --- !u!1 &1864025370 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 8438090608414909058, guid: 535559ffc81ea7749b130032bcaba43f, type: 3}
   m_PrefabInstance: {fileID: 1057284388}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1977431011
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1977431012}
+  - component: {fileID: 1977431014}
+  - component: {fileID: 1977431013}
+  m_Layer: 5
+  m_Name: PageAnimationImage
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!224 &1977431012
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1977431011}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1.0125, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2041376298}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 4, y: -20}
+  m_SizeDelta: {x: 1691.8235, y: 855.3658}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1977431013
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1977431011}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 0.92156863}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 5e7071e2e56304f91905ea14db87ecd0, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1977431014
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1977431011}
+  m_CullTransparentMesh: 1
 --- !u!1 &2037779540
 GameObject:
   m_ObjectHideFlags: 0
@@ -740,58 +863,82 @@ MonoBehaviour:
   pageIllustration: {fileID: 1581665490}
   pageImages:
   - {fileID: 21300000, guid: 888595280b8774a8d9c64cfd41ea02ff, type: 3}
-  - {fileID: 21300000, guid: 888595280b8774a8d9c64cfd41ea02ff, type: 3}
   - {fileID: 21300000, guid: 9929a77d67b9147ffa190a20373fc658, type: 3}
   - {fileID: 21300000, guid: 9929a77d67b9147ffa190a20373fc658, type: 3}
+  - {fileID: 21300000, guid: 78f26671659b34802bbce76ccde3373d, type: 3}
+  - {fileID: 21300000, guid: 7fa40213b264e4d1e9dab0e2d52b4571, type: 3}
+  - {fileID: 21300000, guid: ef09b1757620540dabbec8e53bad6496, type: 3}
   pageContentGroup: {fileID: 2118384998}
+  softEdgeMaterial: {fileID: 2100000, guid: b24fd7be39c864429b00b7526d513dc1, type: 2}
+  journalPageImage: {fileID: 1573550227}
   storyPages:
-  - 'A family of three lived in an old house at the top of a hill.
+  - 'In the old house on the hill, a backpack and a pair of canvas sneakers waited
+    from dawn until dark.
 
+    They had stood ready by the door all day. Outside,
+    the rain only fell harder. The one who had promised her a day out still had not
+    come home.'
+  - 'The girl was done waiting. She shouldered the backpack and slipped out through
+    the kitchen''s back door and into the rain. She only meant to hide for a while
+    at the old lookout behind the house. It was close to home. On clear days, she
+    could even see their roof from the railing.
 
-    The girl''s
-    father was often gone before she woke, and her mother was often busy until well
-    after dark. Getting all three of them around the same table, or out of the house
-    together, it always took planning. They had to choose a day in advance and circle
-    the date in bright red.
+    When someone at home noticed
+    she was gone, they would come looking along the mountain road.
 
+    She wanted
+    to know if she mattered to anyone at all.'
+  - 'But the mountain road had changed in the rain. Muddy water washed over the tops
+    of her shoes. Stone steps surfaced and vanished behind a gray-white veil of rain.
+    Water raced downhill through the roadside ditches, carrying dead leaves with
+    it. More than once, the girl almost turned back. But the lookout had to be just
+    ahead.
 
-    But those circles rarely survived until the day
-    itself. Work came up. Plans changed. Sooner or later, the date would be crossed
-    out and the promise carried over to the following week in a different color of
-    ink.'
-  - 'The girl had argued with her parents about it more times than she could count.
-    At first, she only asked why. Later, the questions became arguments. After enough
-    broken plans, she stopped looking at the date altogether. And yet, whenever a
-    new promise appeared on the calendar, she still packed her backpack early and
-    waited by the door.
+    Just a little farther.'
+  - 'Then came the sound of rushing water from higher up the mountain.
 
+    There
+    had never been a river up there.
 
-    That day, she waited from morning until dusk.
+    A torrent choked with broken branches and
+    loose rock tore through the trees and swallowed the road in an instant. The sky
+    and the trees traded places again and again. Icy water rushed into her mouth
+    and nose. The current dragged the backpack out behind her, its straps biting
+    into her shoulders. By the time she realized she had to wrench herself free,
+    darkness had already closed over her.'
+  - 'When she woke again, she lay facedown on an unfamiliar riverbank. Her backpack
+    was gone. So was the mountain road. Rain dripped from the leaves overhead. No
+    one called her name.
 
+    She waited a long time before taking hold of a cold,
+    rain-slick trunk and pulling herself to her feet.
 
-    Again.
+    All she remembered was
+    that home lay higher up.
 
-
-    Her
-    father had promised to be home before noon. By evening, the soup on the table
-    had already been reheated twice. Her mother came home through the rain with groceries,
-    set a rain-soaked paper bag down in the kitchen, and made her a cup of hot cocoa.
-
-
-    No
-    one mentioned the red circle on the calendar.'
-  - "Before hurrying upstairs to deal with the rainwater seeping in around the windows,
-    her mother told her to finish her cocoa, wash the cup, and head back to her room
-    early. The girl stared at the ring of undissolved brown powder at the bottom
-    of the cup. She could already see tomorrow morning, everyone leaving as usual,
-    the red circle crossed out and moved to the next empty square.\n\nShe did not
-    wash the cup.\n\nShe shouldered the backpack she had packed that morning and
-    slipped out through the kitchen's back door and into the rain. She never meant
-    to be gone long. \n\nWhen her mother found her room empty, when her father finally
-    came home, they would follow the mountain road and come looking for her.\n\nShe
-    only wanted to know that they would."
+    The girl looked upstream.'
+  - And, the story begins...
   typingSpeed: 0.04
   fadeDuration: 0.6
+  pageAnimationImage: {fileID: 1977431013}
+  openBookFrames:
+  - {fileID: 21300000, guid: 4fb685316ca5e4fb990ebe2a50c6452c, type: 3}
+  - {fileID: 21300000, guid: 86570d214a4e34bf19b4c9aa89dab79a, type: 3}
+  - {fileID: 21300000, guid: 28e24bdd17b3c48a1b2c547d40b8296f, type: 3}
+  - {fileID: 21300000, guid: bf5c05f7d262847258a40a207de03276, type: 3}
+  - {fileID: 21300000, guid: f647912ba7a1f4a77a5e99de239b2efd, type: 3}
+  flipPageFrames:
+  - {fileID: 21300000, guid: 5e7071e2e56304f91905ea14db87ecd0, type: 3}
+  - {fileID: 21300000, guid: 61df9ee82fc53421db287510b8059d4c, type: 3}
+  - {fileID: 21300000, guid: 7cd6599a715ba4bc38d57db09e5c8f9a, type: 3}
+  - {fileID: 21300000, guid: f58937b8fcb9f49d39a5fb94daef92a0, type: 3}
+  - {fileID: 21300000, guid: 05d4a0e7910df438eb4a0545cfe6bccf, type: 3}
+  animationFPS: 15
+  imageViewport: {fileID: 1730692658}
+  storyCanvas: {fileID: 2041376297}
+  initialZoom: 5
+  textFadeDuration: 1
+  revealDuration: 2
   cutsceneMuffle: {fileID: 1057284389}
 --- !u!4 &2037779542
 Transform:
@@ -904,6 +1051,7 @@ RectTransform:
   m_Children:
   - {fileID: 1573550226}
   - {fileID: 2118384997}
+  - {fileID: 1977431012}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -940,8 +1088,8 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 1581665489}
   - {fileID: 599584033}
+  - {fileID: 1730692658}
   m_Father: {fileID: 2041376298}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}

@@ -10,6 +10,9 @@ Shader "Custom/VisionHoleShader"
         _HoleActive ("Hole Active", Float) = 0
         _EdgeFeather ("Edge Feather", Range(0.01, 0.5)) = 0.15
         _UseEdgeFeather ("Use Edge Feather", Float) = 0
+        _GlowColor ("Glow Color", Color) = (0.25, 0.15, 0.5, 1)
+        _GlowWidth ("Glow Width", Range(0.01, 1)) = 0.2
+        _GlowStrength ("Glow Strength", Range(0, 1)) = 0
     }
 
     SubShader
@@ -38,6 +41,9 @@ Shader "Custom/VisionHoleShader"
             float _Softness;
             float _HoleActive;
             float _UseEdgeFeather;
+            fixed4 _GlowColor;
+            float _GlowWidth;
+            float _GlowStrength;
 
             struct appdata
             {
@@ -83,6 +89,16 @@ Shader "Custom/VisionHoleShader"
                 );
 
                 hole = lerp(1.0, hole, _HoleActive);
+                // flower glow effect
+                float glow = 1.0 - smoothstep(
+                    radius,
+                    radius + max(_GlowWidth, 0.001),
+                    distanceFromCenter
+                );
+
+                glow *= _HoleActive * _GlowStrength;
+
+                col.rgb = lerp(col.rgb, _GlowColor.rgb, glow);
 
                 float edge = min(
                 min(i.uv.x, 1.0 - i.uv.x),

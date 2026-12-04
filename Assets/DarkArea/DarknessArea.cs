@@ -47,6 +47,22 @@ public class DarknessArea : MonoBehaviour
     private static readonly int HoleActiveID =
         Shader.PropertyToID("_HoleActive");
 
+    [Header("Flower / Hint Glow")]
+    public Color glowColor = new Color(0.25f, 0.15f, 0.5f, 1f);
+        [Range(0.01f, 1f)]
+    public float glowWidth = 0.2f;
+        [Range(0f, 1f)]
+    public float glowStrength = 0.7f;
+
+    private static readonly int GlowColorID =
+        Shader.PropertyToID("_GlowColor");
+
+    private static readonly int GlowWidthID =
+        Shader.PropertyToID("_GlowWidth");
+
+    private static readonly int GlowStrengthID =
+        Shader.PropertyToID("_GlowStrength");
+
     [Header("Switch Visibility")]
     public SpriteRenderer switchSprite;
 
@@ -105,7 +121,9 @@ public class DarknessArea : MonoBehaviour
         propertyBlock.SetFloat(RadiusID, catVision.holeRadius);
         propertyBlock.SetFloat(SoftnessID, catVision.edgeSoftness);
         propertyBlock.SetFloat(HoleActiveID, 1f);
-
+        propertyBlock.SetColor(GlowColorID, glowColor);
+        propertyBlock.SetFloat(GlowWidthID, glowWidth);
+        propertyBlock.SetFloat(GlowStrengthID, glowStrength);
         renderer.SetPropertyBlock(propertyBlock);
     }
 

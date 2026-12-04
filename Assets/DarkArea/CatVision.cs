@@ -37,6 +37,9 @@ public class CatVision : MonoBehaviour
     private static readonly int HoleActiveID =
         Shader.PropertyToID("_HoleActive");
 
+    private static readonly int GlowStrengthID =
+        Shader.PropertyToID("_GlowStrength");
+
     void Start()
     {
         if (hiddenPlatformsRoot != null)
@@ -114,7 +117,7 @@ public class CatVision : MonoBehaviour
         propertyBlock.SetFloat(RadiusID, holeRadius);
         propertyBlock.SetFloat(SoftnessID, edgeSoftness);
         propertyBlock.SetFloat(HoleActiveID, active ? 1f : 0f);
-
+        propertyBlock.SetFloat(GlowStrengthID, 0f);
         darknessRenderer.SetPropertyBlock(propertyBlock);
     }
 
