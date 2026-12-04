@@ -6,13 +6,11 @@ public class SunRay : MonoBehaviour
 {
     [SerializeField]
     private float timerDesync = 0f;
-
-    [SerializeField]
-    private float timerOffset = 1f;
-
     private float currZPosition, nextZPosition, timer, alphaMod;
     private Vector3 currLocation;
     private SpriteRenderer sunrayRenderer;
+
+    private float pi = 3.14159265f;
     // Start is called before the first frame update
     void Start()
     {
@@ -24,7 +22,7 @@ public class SunRay : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (timer > 6.4f * timerOffset) {
+        if (timer > 2 * pi) {
             currLocation = transform.position;
             transform.position = new Vector3 (currLocation.x, currLocation.y, nextZPosition);
             timer = 0f;

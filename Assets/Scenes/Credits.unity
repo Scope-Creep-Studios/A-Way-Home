@@ -1609,7 +1609,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerDesync: 1
-  timerOffset: 1
 --- !u!212 &466083708
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -1692,7 +1691,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 1344478355}
-  - {fileID: 1388431351}
   - {fileID: 2010706532}
   - {fileID: 746425550}
   - {fileID: 1397050844}
@@ -2915,7 +2913,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerDesync: 1.5
-  timerOffset: 0.3
 --- !u!212 &746425552
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -3522,8 +3519,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ed76e9c2ac2ecf247b17cd714bbd4ab0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  timerDesync: 0
-  timerOffset: 0.7
+  timerDesync: 4
 --- !u!212 &1112749494
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -3821,8 +3817,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ed76e9c2ac2ecf247b17cd714bbd4ab0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  timerDesync: 0
-  timerOffset: 0.3
+  timerDesync: 2
 --- !u!212 &1226908513
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -3920,8 +3915,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ed76e9c2ac2ecf247b17cd714bbd4ab0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  timerDesync: 1
-  timerOffset: 1
+  timerDesync: 0
 --- !u!212 &1239766017
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -4639,7 +4633,7 @@ Transform:
   m_LocalScale: {x: 10, y: 10, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 505180044}
+  m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1388431352
 MonoBehaviour:
@@ -4653,8 +4647,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ed76e9c2ac2ecf247b17cd714bbd4ab0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  timerDesync: 1.5
-  timerOffset: 0.3
+  timerDesync: 2
 --- !u!212 &1388431353
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -4753,7 +4746,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerDesync: 1.5
-  timerOffset: 0.7
 --- !u!212 &1397050846
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -5008,7 +5000,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerDesync: 2
-  timerOffset: 0.3
 --- !u!212 &1529126004
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -5983,7 +5974,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerDesync: 0
-  timerOffset: 1
 --- !u!212 &1879911552
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -6381,7 +6371,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   timerDesync: 1.5
-  timerOffset: 0.7
 --- !u!212 &2010706534
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -6564,8 +6553,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ed76e9c2ac2ecf247b17cd714bbd4ab0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  timerDesync: 2
-  timerOffset: 0.7
+  timerDesync: 4
 --- !u!212 &2052477827
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -6663,8 +6651,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ed76e9c2ac2ecf247b17cd714bbd4ab0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  timerDesync: 1
-  timerOffset: 0.3
+  timerDesync: 2
 --- !u!212 &2058649402
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -6949,6 +6936,7 @@ SceneRoots:
   - {fileID: 281457219}
   - {fileID: 1476958090}
   - {fileID: 874708198}
+  - {fileID: 1388431351}
   - {fileID: 1226908514}
   - {fileID: 1112749495}
   - {fileID: 1529126005}
