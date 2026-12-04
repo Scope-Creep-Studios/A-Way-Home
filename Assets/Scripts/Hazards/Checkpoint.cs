@@ -11,8 +11,7 @@ public class Checkpoint : MonoBehaviour
     [SerializeField] private Sprite _unlit;
     [SerializeField] private Sprite _lit;
 
-    public UnityEvent Activated;   // For Audio @evan. Like a chime or smthn idk.
-
+    public MusicMuffler CheckPointMuffle;
     public Vector2 SpawnPoint => _spawnPoint != null
         ? (Vector2)_spawnPoint.position
         : (Vector2)transform.position;
@@ -27,10 +26,16 @@ public class Checkpoint : MonoBehaviour
     public void Activate()
     {
         ShowLit(true);
-        Activated.Invoke();
+        
+        CheckPointMuffle.SetFilter(true,800);
+        Invoke(nameof(UnMuffle),2.0f);
         AudioController.Instance.Play(SoundCategory.Checkpoint,0);
     }
 
+    private void UnMuffle()
+    {
+        CheckPointMuffle.SetFilter(false,20000);
+    }
     public void Deactivate() => ShowLit(false);
 
     private void ShowLit(bool lit)

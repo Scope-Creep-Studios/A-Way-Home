@@ -91,6 +91,7 @@ public class MemoryFlashbackController : MonoBehaviour
             if (!finished)
             {
                 finished = true;
+                AudioController.Instance.Stop(SoundCategory.Music);
                 Finished?.Invoke();
             }
 

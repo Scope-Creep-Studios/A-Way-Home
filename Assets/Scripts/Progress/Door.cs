@@ -75,10 +75,15 @@ public class Door : MonoBehaviour
                 doorMuffler.SetFilter(true, 20);
                 AudioController.Instance.Play(SoundCategory.Interactable,0);
                 
-                if (LevelFader.Instance != null)
+                if (LevelFader.Instance != null){
+                
+                    AudioController.Instance.Stop(SoundCategory.Music);
                     LevelFader.Instance.Play(() => SceneManager.LoadScene(nextSceneName));
-                else
+                }
+                else{
                     SceneManager.LoadScene(nextSceneName);
+                    AudioController.Instance.Stop(SoundCategory.Music);
+                }
             }
             else
             {
