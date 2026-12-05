@@ -19,6 +19,8 @@ public class PlatformAbility : MonoBehaviour
     private PlatformerController _controller;
     private float _timeLeft;
 
+    private SpriteRenderer _platformTimerSprite;
+
     public Vector2 PlatformSize => Vector2.Scale(_character.PlatformCollider.size, transform.lossyScale);
     public Vector2 PlatformOffset => Vector2.Scale(_character.PlatformCollider.offset, transform.lossyScale);
 
@@ -26,6 +28,7 @@ public class PlatformAbility : MonoBehaviour
     {
         _character = GetComponent<Character>();
         _controller = GetComponent<PlatformerController>();
+        _platformTimerSprite = _spiritPlatformUI.GetComponent<SpriteRenderer>();
     }
 
     private void Update()
@@ -46,6 +49,7 @@ public class PlatformAbility : MonoBehaviour
             {
                 _spiritPlatformUI.transform.localScale = new Vector3(_timeLeft,0.3f,1f);
                 _spiritPlatformUI.transform.localPosition = new Vector3((_timeLeft * 0.5f) - 6.42f, 5.73f, 0.5f);
+                _platformTimerSprite.color = new Color(6f / _timeLeft - 1f,0f + _timeLeft / 6f, 0.0f);
                 _timeLeft -= Time.deltaTime;
                 if(_timeLeft >= 1.19f && _timeLeft <=1.2f )
                 {
@@ -57,6 +61,7 @@ public class PlatformAbility : MonoBehaviour
             {
                 _spiritPlatformUI.transform.localScale = new Vector3(_timeLeft * 2f,0.3f,1f);
                 _spiritPlatformUI.transform.localPosition = new Vector3(_timeLeft - 6.42f, 5.73f, 0.5f);
+                _platformTimerSprite.color = new Color(3f / _timeLeft - 1f,0f + _timeLeft / 3f, 0.0f);
                 _timeLeft -= Time.deltaTime;
                 if(_timeLeft >= 1.19f && _timeLeft <=1.2f )
                 {
@@ -75,11 +80,13 @@ public class PlatformAbility : MonoBehaviour
         {
             _spiritPlatformUI.transform.localScale = new Vector3(_lifetime,0.3f,1f);
             _spiritPlatformUI.transform.localPosition = new Vector3(_lifetime * 0.5f - 6.42f, 5.73f, 0.5f);
+            _platformTimerSprite.color = new Color(1.0f, 1.0f, 1.0f);
         }
         else
         {
             _spiritPlatformUI.transform.localScale = new Vector3(_lifetime * 2,0.3f,1f);
             _spiritPlatformUI.transform.localPosition = new Vector3(_lifetime - 6.42f, 5.73f, 0.5f);
+            _platformTimerSprite.color = new Color(1.0f, 1.0f, 1.0f);
         }
 
 
