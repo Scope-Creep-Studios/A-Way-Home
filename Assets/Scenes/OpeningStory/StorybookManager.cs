@@ -127,7 +127,7 @@ public class StorybookManager : MonoBehaviour
             {
                 cutsceneMuffle.SetFilter(true, 20);
             }
-
+            AudioController.Instance.Stop(SoundCategory.Music);
             SceneManager.LoadScene("Level1Beta");
             return;
         }
