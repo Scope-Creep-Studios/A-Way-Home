@@ -438,7 +438,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   text: {fileID: 386440485}
-  showOnStart: 1
+  showOnStart: 0
   fadeSpeed: 1
   flashSpeed: 4
   flashMinAlpha: 0.3

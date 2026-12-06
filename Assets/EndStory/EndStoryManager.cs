@@ -142,7 +142,6 @@ public class EndStoryManager : MonoBehaviour
             new char[] { '\n' },
             StringSplitOptions.RemoveEmptyEntries
         );
-        continueIcon.SetActive(true);
         currentSentence = 0;
         sentenceEndCharacters = new int[sentences.Length];
 
@@ -213,7 +212,7 @@ public class EndStoryManager : MonoBehaviour
         {
             journalPageImage.enabled = true;
         }
-
+        continueIcon.SetActive(true);
         pageContentGroup.alpha = 1;
         illustrationGroup.alpha = 1;
 
@@ -368,7 +367,6 @@ public class EndStoryManager : MonoBehaviour
         {
             journalPageImage.enabled = false;
         }
-
         yield return StartCoroutine(
             PlayFrameAnimation(flipPageFrames)
         );
@@ -381,7 +379,7 @@ public class EndStoryManager : MonoBehaviour
         {
             journalPageImage.enabled = true;
         }
-
+        continueIcon.SetActive(true);
         if (pageIllustration != null)
         {
             pageIllustration.enabled =

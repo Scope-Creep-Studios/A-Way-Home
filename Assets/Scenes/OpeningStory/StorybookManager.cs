@@ -64,7 +64,6 @@ public class StorybookManager : MonoBehaviour
         }
 
         pageContentGroup.alpha = 0;
-
         if (pageIllustration != null)
         {
             originalImageScale =
@@ -137,7 +136,6 @@ public class StorybookManager : MonoBehaviour
             new char[] { '\n' },
             System.StringSplitOptions.RemoveEmptyEntries
         );
-        continueIcon.SetActive(true);
         currentSentence = 0;
         sentenceEndCharacters = new int[sentences.Length];
 
@@ -235,6 +233,7 @@ public class StorybookManager : MonoBehaviour
         {
             journalPageImage.enabled = true;
         }
+        continueIcon.SetActive(true);
 
         yield return StartCoroutine(Fade(0, 1));
 
@@ -272,6 +271,7 @@ public class StorybookManager : MonoBehaviour
         {
             journalPageImage.enabled = true;
         }
+        continueIcon.SetActive(true);
 
         yield return StartCoroutine(Fade(0, 1));
 
