@@ -11,6 +11,7 @@ public class EndStoryManager : MonoBehaviour
     public TMP_Text rightPageText;
     public Image pageIllustration;
     public Sprite[] pageImages;
+    public GameObject continueIcon;
 
     public CanvasGroup pageContentGroup;
     public CanvasGroup illustrationGroup;
@@ -141,7 +142,7 @@ public class EndStoryManager : MonoBehaviour
             new char[] { '\n' },
             StringSplitOptions.RemoveEmptyEntries
         );
-
+        continueIcon.SetActive(true);
         currentSentence = 0;
         sentenceEndCharacters = new int[sentences.Length];
 
@@ -334,7 +335,7 @@ public class EndStoryManager : MonoBehaviour
     IEnumerator NextPageTransition()
     {
         isTransitioning = true;
-
+        continueIcon.SetActive(false);
         pageContentGroup.alpha = 0;
         illustrationGroup.alpha = 0;
 

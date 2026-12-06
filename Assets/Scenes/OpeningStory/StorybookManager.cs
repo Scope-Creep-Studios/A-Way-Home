@@ -11,6 +11,7 @@ public class StorybookManager : MonoBehaviour
     public Sprite[] pageImages;
     public CanvasGroup pageContentGroup;
     public Material softEdgeMaterial;
+    public GameObject continueIcon;
 
     [Header("Page Settings")]
     public Image journalPageImage;
@@ -136,7 +137,7 @@ public class StorybookManager : MonoBehaviour
             new char[] { '\n' },
             System.StringSplitOptions.RemoveEmptyEntries
         );
-
+        continueIcon.SetActive(true);
         currentSentence = 0;
         sentenceEndCharacters = new int[sentences.Length];
 
@@ -245,6 +246,7 @@ public class StorybookManager : MonoBehaviour
     {
         isTransitioning = true;
 
+        continueIcon.SetActive(false);
         if (currentPage == storyPages.Length - 1)
         {
             yield return StartCoroutine(FinalPageTransition());
