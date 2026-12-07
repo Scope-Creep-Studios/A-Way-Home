@@ -47,8 +47,6 @@ Shader "Unlit/SunRays"
                 return o;
             }
 
-//sourced from https://www.shadertoy.com/view/4sX3Wr
-// MrSurly
             
             fixed4 frag (v2f i) : SV_Target
             {
@@ -56,7 +54,7 @@ Shader "Unlit/SunRays"
                     float alpha = i.uv.y;
                     float t = cos(_Time.y);
                     t = t * 0.4 + 0.5;
-                    float2 bounds = float2(t, 1 + t);
+                    float2 bounds = float2(t, 0.75 + t);
                     alpha = smoothstep(bounds.x, bounds.y, uv.y);
                     float4 pix = tex2D(_iChannel0, uv);
                     pix.a = alpha / 2;

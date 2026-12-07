@@ -19,6 +19,8 @@ public class Door : MonoBehaviour
     private GameManager gameManager;
 
     private bool playerNearby = false;
+
+    private bool seenDialogue = false;
     public MusicMuffler doorMuffler;
     private void Start()
     {
@@ -85,8 +87,9 @@ public class Door : MonoBehaviour
                     AudioController.Instance.Stop(SoundCategory.Music);
                 }
             }
-            else
+            else if(!seenDialogue)
             {
+                seenDialogue = true;
                 DialogueSystem.DialogueEntry[] dialogue =
                     dialogueSystem.GetDialogue(
                         "Door", doorName, gameState);

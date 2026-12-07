@@ -11,6 +11,7 @@ public class EndStoryManager : MonoBehaviour
     public TMP_Text rightPageText;
     public Image pageIllustration;
     public Sprite[] pageImages;
+    public GameObject continueIcon;
 
     public CanvasGroup pageContentGroup;
     public CanvasGroup illustrationGroup;
@@ -141,7 +142,6 @@ public class EndStoryManager : MonoBehaviour
             new char[] { '\n' },
             StringSplitOptions.RemoveEmptyEntries
         );
-
         currentSentence = 0;
         sentenceEndCharacters = new int[sentences.Length];
 
@@ -212,7 +212,7 @@ public class EndStoryManager : MonoBehaviour
         {
             journalPageImage.enabled = true;
         }
-
+        continueIcon.SetActive(true);
         pageContentGroup.alpha = 1;
         illustrationGroup.alpha = 1;
 
@@ -334,7 +334,7 @@ public class EndStoryManager : MonoBehaviour
     IEnumerator NextPageTransition()
     {
         isTransitioning = true;
-
+        continueIcon.SetActive(false);
         pageContentGroup.alpha = 0;
         illustrationGroup.alpha = 0;
 
@@ -367,7 +367,6 @@ public class EndStoryManager : MonoBehaviour
         {
             journalPageImage.enabled = false;
         }
-
         yield return StartCoroutine(
             PlayFrameAnimation(flipPageFrames)
         );
@@ -380,7 +379,7 @@ public class EndStoryManager : MonoBehaviour
         {
             journalPageImage.enabled = true;
         }
-
+        continueIcon.SetActive(true);
         if (pageIllustration != null)
         {
             pageIllustration.enabled =

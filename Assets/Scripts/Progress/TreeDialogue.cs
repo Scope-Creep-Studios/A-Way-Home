@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-public class Tree : MonoBehaviour
+public class TreeDialogue : MonoBehaviour
 {
 
     public GameObject interactText;
@@ -42,7 +42,7 @@ public class Tree : MonoBehaviour
                 interactText.SetActive(true);
             }
         }
-        if (other.gameObject.CompareTag("Player") && UnlockBool.IsLocked == true) {
+        if (other.gameObject.CompareTag("Player")) {
             if (LockedTextGirl != null)
             {
                 LockedTextGirl.SetActive(true);

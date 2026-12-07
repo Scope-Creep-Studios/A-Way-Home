@@ -11,6 +11,7 @@ public class StorybookManager : MonoBehaviour
     public Sprite[] pageImages;
     public CanvasGroup pageContentGroup;
     public Material softEdgeMaterial;
+    public GameObject continueIcon;
 
     [Header("Page Settings")]
     public Image journalPageImage;
@@ -63,7 +64,6 @@ public class StorybookManager : MonoBehaviour
         }
 
         pageContentGroup.alpha = 0;
-
         if (pageIllustration != null)
         {
             originalImageScale =
@@ -136,7 +136,6 @@ public class StorybookManager : MonoBehaviour
             new char[] { '\n' },
             System.StringSplitOptions.RemoveEmptyEntries
         );
-
         currentSentence = 0;
         sentenceEndCharacters = new int[sentences.Length];
 
@@ -234,6 +233,7 @@ public class StorybookManager : MonoBehaviour
         {
             journalPageImage.enabled = true;
         }
+        continueIcon.SetActive(true);
 
         yield return StartCoroutine(Fade(0, 1));
 
@@ -245,6 +245,7 @@ public class StorybookManager : MonoBehaviour
     {
         isTransitioning = true;
 
+        continueIcon.SetActive(false);
         if (currentPage == storyPages.Length - 1)
         {
             yield return StartCoroutine(FinalPageTransition());
@@ -270,6 +271,7 @@ public class StorybookManager : MonoBehaviour
         {
             journalPageImage.enabled = true;
         }
+        continueIcon.SetActive(true);
 
         yield return StartCoroutine(Fade(0, 1));
 
