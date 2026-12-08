@@ -9024,6 +9024,7 @@ GameObject:
   - component: {fileID: 303776550}
   - component: {fileID: 303776549}
   - component: {fileID: 303776551}
+  - component: {fileID: 303776552}
   m_Layer: 0
   m_Name: River01
   m_TagString: Untagged
@@ -9111,8 +9112,29 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   cam: {fileID: 519420028}
-  parallaxEffect: -0.15
+  parallaxEffect: -0.4
   panelNumber: 0
+--- !u!114 &303776552
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 303776548}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f700bce28e56d540b2c6fd93956efbd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DefaultAnimationCycle: []
+  Framerate: 3
+  SpriteRenderer: {fileID: 0}
+  index: 0
+  AirborneCycle:
+  - {fileID: 21300000, guid: 59b68667a85a6d048b78c584d19ce959, type: 3}
+  - {fileID: 21300000, guid: 80c1fca655fe2db4da80710f5bb3509e, type: 3}
+  - {fileID: 21300000, guid: c0faf57ac750c404594d5de334abb92a, type: 3}
+  AirborneFps: 3
 --- !u!1001 &304435284
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9232,7 +9254,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 0, y: 240}
+  m_AnchoredPosition: {x: 0, y: 155}
   m_SizeDelta: {x: 1620, y: 200}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &308513219
@@ -9504,7 +9526,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -146, y: 30}
+  m_AnchoredPosition: {x: -128, y: 44}
   m_SizeDelta: {x: 1000, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1001 &341866541
@@ -9686,6 +9708,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 1640592491}
   - {fileID: 1431464187}
   - {fileID: 441132185}
   - {fileID: 790762463}
@@ -9762,15 +9785,15 @@ RectTransform:
   m_GameObject: {fileID: 367688110}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.8, y: 0.8, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1636167368}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 0, y: 510}
-  m_SizeDelta: {x: 1500, y: 900}
+  m_AnchoredPosition: {x: 0, y: 380}
+  m_SizeDelta: {x: 1924, y: 943}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &368192342
 GameObject:
@@ -41585,11 +41608,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3162063712265699389, guid: 8b8d9d26de87e434892c7055f94474d1, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 90.42
+      value: 92.63
       objectReference: {fileID: 0}
     - target: {fileID: 3162063712265699389, guid: 8b8d9d26de87e434892c7055f94474d1, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -8.12
+      value: -8.41
       objectReference: {fileID: 0}
     - target: {fileID: 3162063712265699389, guid: 8b8d9d26de87e434892c7055f94474d1, type: 3}
       propertyPath: m_LocalPosition.z
@@ -44004,6 +44027,7 @@ GameObject:
   - component: {fileID: 644408750}
   - component: {fileID: 644408752}
   - component: {fileID: 644408751}
+  - component: {fileID: 644408753}
   m_Layer: 0
   m_Name: River01
   m_TagString: Untagged
@@ -44039,7 +44063,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   cam: {fileID: 519420028}
-  parallaxEffect: -0.15
+  parallaxEffect: -0.4
   panelNumber: 0
 --- !u!212 &644408752
 SpriteRenderer:
@@ -44093,6 +44117,27 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &644408753
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 644408749}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f700bce28e56d540b2c6fd93956efbd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DefaultAnimationCycle: []
+  Framerate: 3
+  SpriteRenderer: {fileID: 0}
+  index: 0
+  AirborneCycle:
+  - {fileID: 21300000, guid: 59b68667a85a6d048b78c584d19ce959, type: 3}
+  - {fileID: 21300000, guid: 80c1fca655fe2db4da80710f5bb3509e, type: 3}
+  - {fileID: 21300000, guid: c0faf57ac750c404594d5de334abb92a, type: 3}
+  AirborneFps: 3
 --- !u!1 &657021822
 GameObject:
   m_ObjectHideFlags: 0
@@ -44617,11 +44662,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3162063712265699389, guid: 8b8d9d26de87e434892c7055f94474d1, type: 3}
       propertyPath: m_LocalScale.x
-      value: 1.62
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3162063712265699389, guid: 8b8d9d26de87e434892c7055f94474d1, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.56
+      value: 0.7
       objectReference: {fileID: 0}
     - target: {fileID: 3162063712265699389, guid: 8b8d9d26de87e434892c7055f94474d1, type: 3}
       propertyPath: m_LocalPosition.x
@@ -44667,6 +44712,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: LogPlatform (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 6875389380469061311, guid: 8b8d9d26de87e434892c7055f94474d1, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 7824f8dc9f8126446900516492824601, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -44772,6 +44821,7 @@ GameObject:
   - component: {fileID: 808607298}
   - component: {fileID: 808607300}
   - component: {fileID: 808607299}
+  - component: {fileID: 808607301}
   m_Layer: 0
   m_Name: River01
   m_TagString: Untagged
@@ -44807,7 +44857,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   cam: {fileID: 519420028}
-  parallaxEffect: -0.15
+  parallaxEffect: -0.4
   panelNumber: 0
 --- !u!212 &808607300
 SpriteRenderer:
@@ -44861,6 +44911,27 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &808607301
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 808607297}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f700bce28e56d540b2c6fd93956efbd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DefaultAnimationCycle: []
+  Framerate: 3
+  SpriteRenderer: {fileID: 0}
+  index: 0
+  AirborneCycle:
+  - {fileID: 21300000, guid: 59b68667a85a6d048b78c584d19ce959, type: 3}
+  - {fileID: 21300000, guid: 80c1fca655fe2db4da80710f5bb3509e, type: 3}
+  - {fileID: 21300000, guid: c0faf57ac750c404594d5de334abb92a, type: 3}
+  AirborneFps: 3
 --- !u!1 &818150042
 GameObject:
   m_ObjectHideFlags: 0
@@ -46065,7 +46136,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 3162063712265699389, guid: 8b8d9d26de87e434892c7055f94474d1, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 41.41
+      value: 44.48
       objectReference: {fileID: 0}
     - target: {fileID: 3162063712265699389, guid: 8b8d9d26de87e434892c7055f94474d1, type: 3}
       propertyPath: m_LocalPosition.y
@@ -47915,6 +47986,7 @@ GameObject:
   - component: {fileID: 1295468582}
   - component: {fileID: 1295468584}
   - component: {fileID: 1295468583}
+  - component: {fileID: 1295468585}
   m_Layer: 0
   m_Name: River01
   m_TagString: Untagged
@@ -47950,7 +48022,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   cam: {fileID: 519420028}
-  parallaxEffect: -0.15
+  parallaxEffect: -0.4
   panelNumber: 0
 --- !u!212 &1295468584
 SpriteRenderer:
@@ -48004,6 +48076,27 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1295468585
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1295468581}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f700bce28e56d540b2c6fd93956efbd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DefaultAnimationCycle: []
+  Framerate: 3
+  SpriteRenderer: {fileID: 0}
+  index: 0
+  AirborneCycle:
+  - {fileID: 21300000, guid: 59b68667a85a6d048b78c584d19ce959, type: 3}
+  - {fileID: 21300000, guid: 80c1fca655fe2db4da80710f5bb3509e, type: 3}
+  - {fileID: 21300000, guid: c0faf57ac750c404594d5de334abb92a, type: 3}
+  AirborneFps: 3
 --- !u!1001 &1357304271
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -48077,6 +48170,7 @@ GameObject:
   - component: {fileID: 1368457940}
   - component: {fileID: 1368457942}
   - component: {fileID: 1368457941}
+  - component: {fileID: 1368457943}
   m_Layer: 0
   m_Name: River01
   m_TagString: Untagged
@@ -48112,7 +48206,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   cam: {fileID: 519420028}
-  parallaxEffect: -0.15
+  parallaxEffect: -0.4
   panelNumber: 0
 --- !u!212 &1368457942
 SpriteRenderer:
@@ -48166,6 +48260,27 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1368457943
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1368457939}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f700bce28e56d540b2c6fd93956efbd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DefaultAnimationCycle: []
+  Framerate: 3
+  SpriteRenderer: {fileID: 0}
+  index: 0
+  AirborneCycle:
+  - {fileID: 21300000, guid: 59b68667a85a6d048b78c584d19ce959, type: 3}
+  - {fileID: 21300000, guid: 80c1fca655fe2db4da80710f5bb3509e, type: 3}
+  - {fileID: 21300000, guid: c0faf57ac750c404594d5de334abb92a, type: 3}
+  AirborneFps: 3
 --- !u!1001 &1372414035
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -49484,15 +49599,15 @@ RectTransform:
   m_GameObject: {fileID: 1532458993}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.8, y: 0.8, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1636167368}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 0, y: 510}
-  m_SizeDelta: {x: 1500, y: 900}
+  m_AnchoredPosition: {x: 0, y: 380}
+  m_SizeDelta: {x: 1924, y: 943}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1558759224
 GameObject:
@@ -49728,7 +49843,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 674, y: -66}
+  m_AnchoredPosition: {x: 700, y: -48}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1584265184
@@ -50139,6 +50254,7 @@ GameObject:
   - component: {fileID: 1638953788}
   - component: {fileID: 1638953790}
   - component: {fileID: 1638953789}
+  - component: {fileID: 1638953791}
   m_Layer: 0
   m_Name: River01
   m_TagString: Untagged
@@ -50155,7 +50271,7 @@ Transform:
   m_GameObject: {fileID: 1638953787}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: -15, z: -4}
+  m_LocalPosition: {x: 0, y: -16, z: -4}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -50174,7 +50290,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   cam: {fileID: 519420028}
-  parallaxEffect: -0.15
+  parallaxEffect: -0.4
   panelNumber: 0
 --- !u!212 &1638953790
 SpriteRenderer:
@@ -50183,6 +50299,149 @@ SpriteRenderer:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1638953787}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: -431882965
+  m_SortingLayer: 6
+  m_SortingOrder: 3
+  m_Sprite: {fileID: 21300000, guid: 59b68667a85a6d048b78c584d19ce959, type: 3}
+  m_Color: {r: 0.5849056, g: 0.5849056, b: 0.5849056, a: 1}
+  m_FlipX: 1
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 60.00356, y: 33.752003}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_MaskInteraction: 0
+  m_SpriteSortPoint: 0
+--- !u!114 &1638953791
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1638953787}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f700bce28e56d540b2c6fd93956efbd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DefaultAnimationCycle: []
+  Framerate: 3
+  SpriteRenderer: {fileID: 0}
+  index: 0
+  AirborneCycle:
+  - {fileID: 21300000, guid: 59b68667a85a6d048b78c584d19ce959, type: 3}
+  - {fileID: 21300000, guid: 80c1fca655fe2db4da80710f5bb3509e, type: 3}
+  - {fileID: 21300000, guid: c0faf57ac750c404594d5de334abb92a, type: 3}
+  AirborneFps: 3
+--- !u!1 &1640592490
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1640592491}
+  - component: {fileID: 1640592494}
+  - component: {fileID: 1640592493}
+  - component: {fileID: 1640592492}
+  m_Layer: 0
+  m_Name: River01 (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1640592491
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1640592490}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -119.8, y: -7.7, z: -1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 359537413}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1640592492
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1640592490}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f700bce28e56d540b2c6fd93956efbd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DefaultAnimationCycle: []
+  Framerate: 3
+  SpriteRenderer: {fileID: 0}
+  index: 0
+  AirborneCycle:
+  - {fileID: 21300000, guid: 59b68667a85a6d048b78c584d19ce959, type: 3}
+  - {fileID: 21300000, guid: 80c1fca655fe2db4da80710f5bb3509e, type: 3}
+  - {fileID: 21300000, guid: c0faf57ac750c404594d5de334abb92a, type: 3}
+  AirborneFps: 3
+--- !u!114 &1640592493
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1640592490}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a04f26685960ae4785b2e6c34a76cbd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  cam: {fileID: 519420028}
+  parallaxEffect: -0.4
+  panelNumber: 0
+--- !u!212 &1640592494
+SpriteRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1640592490}
   m_Enabled: 1
   m_CastShadows: 0
   m_ReceiveShadows: 0
@@ -50709,6 +50968,7 @@ GameObject:
   - component: {fileID: 1731590514}
   - component: {fileID: 1731590516}
   - component: {fileID: 1731590515}
+  - component: {fileID: 1731590517}
   m_Layer: 0
   m_Name: River01
   m_TagString: Untagged
@@ -50744,7 +51004,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   cam: {fileID: 519420028}
-  parallaxEffect: -0.15
+  parallaxEffect: -0.4
   panelNumber: 0
 --- !u!212 &1731590516
 SpriteRenderer:
@@ -50798,6 +51058,27 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1731590517
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1731590513}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f700bce28e56d540b2c6fd93956efbd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DefaultAnimationCycle: []
+  Framerate: 3
+  SpriteRenderer: {fileID: 0}
+  index: 0
+  AirborneCycle:
+  - {fileID: 21300000, guid: 59b68667a85a6d048b78c584d19ce959, type: 3}
+  - {fileID: 21300000, guid: 80c1fca655fe2db4da80710f5bb3509e, type: 3}
+  - {fileID: 21300000, guid: c0faf57ac750c404594d5de334abb92a, type: 3}
+  AirborneFps: 3
 --- !u!1 &1737951753
 GameObject:
   m_ObjectHideFlags: 0
@@ -51772,6 +52053,7 @@ GameObject:
   - component: {fileID: 1874903336}
   - component: {fileID: 1874903338}
   - component: {fileID: 1874903337}
+  - component: {fileID: 1874903339}
   m_Layer: 0
   m_Name: River01
   m_TagString: Untagged
@@ -51807,7 +52089,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   cam: {fileID: 519420028}
-  parallaxEffect: -0.15
+  parallaxEffect: -0.4
   panelNumber: 0
 --- !u!212 &1874903338
 SpriteRenderer:
@@ -51861,6 +52143,27 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1874903339
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1874903335}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f700bce28e56d540b2c6fd93956efbd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DefaultAnimationCycle: []
+  Framerate: 3
+  SpriteRenderer: {fileID: 0}
+  index: 0
+  AirborneCycle:
+  - {fileID: 21300000, guid: 59b68667a85a6d048b78c584d19ce959, type: 3}
+  - {fileID: 21300000, guid: 80c1fca655fe2db4da80710f5bb3509e, type: 3}
+  - {fileID: 21300000, guid: c0faf57ac750c404594d5de334abb92a, type: 3}
+  AirborneFps: 3
 --- !u!1 &1886529077
 GameObject:
   m_ObjectHideFlags: 0
@@ -52763,6 +53066,7 @@ GameObject:
   - component: {fileID: 1921896636}
   - component: {fileID: 1921896638}
   - component: {fileID: 1921896637}
+  - component: {fileID: 1921896639}
   m_Layer: 0
   m_Name: River01
   m_TagString: Untagged
@@ -52798,7 +53102,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   cam: {fileID: 519420028}
-  parallaxEffect: -0.15
+  parallaxEffect: -0.4
   panelNumber: 0
 --- !u!212 &1921896638
 SpriteRenderer:
@@ -52852,6 +53156,27 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &1921896639
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1921896635}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f700bce28e56d540b2c6fd93956efbd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  DefaultAnimationCycle: []
+  Framerate: 3
+  SpriteRenderer: {fileID: 0}
+  index: 0
+  AirborneCycle:
+  - {fileID: 21300000, guid: 59b68667a85a6d048b78c584d19ce959, type: 3}
+  - {fileID: 21300000, guid: 80c1fca655fe2db4da80710f5bb3509e, type: 3}
+  - {fileID: 21300000, guid: c0faf57ac750c404594d5de334abb92a, type: 3}
+  AirborneFps: 3
 --- !u!1 &1931477483
 GameObject:
   m_ObjectHideFlags: 0
@@ -54423,11 +54748,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 4685023328371967439, guid: 378ba5e52439c144f975f23e956ac5a8, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -54.4
+      value: -54.3
       objectReference: {fileID: 0}
     - target: {fileID: 4685023328371967439, guid: 378ba5e52439c144f975f23e956ac5a8, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -2.05
+      value: -1.95
       objectReference: {fileID: 0}
     - target: {fileID: 4685023328371967439, guid: 378ba5e52439c144f975f23e956ac5a8, type: 3}
       propertyPath: m_LocalPosition.z

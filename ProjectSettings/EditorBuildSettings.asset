@@ -21,7 +21,7 @@ EditorBuildSettings:
     path: Assets/Scenes/Main Menu.unity
     guid: b7fb86346959eac43ba9efca47e122f4
   - enabled: 1
-    path: Assets/OpeningStory/OpeningStory.unity
+    path: Assets/Scenes/OpeningStory/OpeningStory.unity
     guid: a2a54a8eb4af64aaab7065a2b9431df6
   - enabled: 1
     path: Assets/Scenes/Level1Beta.unity
