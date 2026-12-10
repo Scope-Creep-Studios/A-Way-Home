@@ -1008,11 +1008,11 @@ MonoBehaviour:
   journalPageImage: {fileID: 1573550227}
   storyPages:
   - 'In the old house on the hill, a backpack and a pair of canvas sneakers waited
-    from dawn until dark.
+    from dawn til dusk.
 
-    They had stood ready by the door all day. Outside,
-    the rain only fell harder. The one who had promised her a day out still had not
-    come home.'
+    They had stood ready by the door all day. Outside, the
+    rain only fell harder. The one who had promised her a day out still had not come
+    home.'
   - 'The girl was done waiting. She shouldered the backpack and slipped out through
     the kitchen''s back door and into the rain. She only meant to hide for a while
     at the old lookout behind the house. It was close to home. On clear days, she
@@ -1021,8 +1021,8 @@ MonoBehaviour:
     When someone at home noticed
     she was gone, they would come looking along the mountain road.
 
-    She wanted
-    to know if she mattered to anyone at all.'
+    She just
+    wanted to know if she mattered to anyone at all.'
   - 'But the mountain road had changed in the rain. Muddy water washed over the tops
     of her shoes. Stone steps surfaced and vanished behind a gray-white veil of rain.
     Water raced downhill through the roadside ditches, carrying dead leaves with
@@ -1074,6 +1074,8 @@ MonoBehaviour:
   initialZoom: 5
   textFadeDuration: 1
   revealDuration: 2
+  finalPageFont: {fileID: 11400000, guid: f5c87774ca21338499c5bcab4f98b5a8, type: 2}
+  finalPageFontSize: 52
   cutsceneMuffle: {fileID: 1057284389}
 --- !u!4 &2037779542
 Transform:
