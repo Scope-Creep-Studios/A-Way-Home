@@ -179,14 +179,24 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "However little known the feelings or views of such a man may be on his
-    first entering a neighbourhood\n\n\u201CMy dear Mr. Bennet,\u201D said his wife
-    to him one day, \u201Chave you heard that Netherfield Park is let at last?\u201D\n\nMr.
-    Bennet replied that he had not.\n\u201CBut it is,\u201D returned she; \u201Cfor
-    Mrs. Long has just been here, and she told me all about it.\u201D\n\nMr. Bennet
-    made no answer.\n\n\u201CDo you not want to know who has taken it?\u201D cried
-    his wife impatiently.\n\n\u201CYou want to tell me, and I have no objection to
-    hearing it.\u201D\n\nThis was invitation enough."
+  m_text: 'After that, there was always an extra bowl at the table. Her mother would
+    fill it with soup before she realized what she had done. The girl would look
+    up whenever she heard footsteps beyond the door. Neither of them ever mentioned
+    it. The empty bowl was only put away after everything on the table had gone cold.
+
+
+    When
+    the rainy season ended, the girl found a cat-shaped stone by the front door.
+    It had round ears and a tail curled against its side, as though it had traveled
+    a very long way and finally fallen asleep there.
+
+
+    She carried it inside
+    and placed it beside the ring.
+
+
+    The sunlight was warm and bright that day.
+    On the windowsill, they basked in it side by side.'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: f5c87774ca21338499c5bcab4f98b5a8, type: 2}
   m_sharedMaterial: {fileID: -3350355341010591426, guid: f5c87774ca21338499c5bcab4f98b5a8, type: 2}
@@ -213,8 +223,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 27.57
-  m_fontSizeBase: 27.57
+  m_fontSize: 30
+  m_fontSizeBase: 30
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -789,7 +799,7 @@ RectTransform:
   m_GameObject: {fileID: 1581665488}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1.0305895, y: 1.0305895, z: 1.0305895}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 874340981}
@@ -1029,7 +1039,7 @@ MonoBehaviour:
   - 'After that, there was always an extra bowl at the table. Her mother would fill
     it with soup before she realized what she had done. The girl would look up whenever
     she heard footsteps beyond the door. Neither of them ever mentioned it. The empty
-    bowl was never put away until every dish on the table had gone cold.
+    bowl was only put away after everything on the table had gone cold.
 
     When
     the rainy season ended, the girl found a cat-shaped stone by the front door.
@@ -1040,7 +1050,7 @@ MonoBehaviour:
     placed it beside the ring.
 
     The sunlight was warm and bright that day. On
-    the windowsill, they basked in it side by side...'
+    the windowsill, they basked in it side by side.'
   typingSpeed: 0.04
   pageAnimationImage: {fileID: 1093021690}
   flipPageFrames:
@@ -1059,6 +1069,8 @@ MonoBehaviour:
   journalPageImage: {fileID: 1573550227}
   imageViewport: {fileID: 874340981}
   shrinkDuration: 2
+  firstPageFont: {fileID: 11400000, guid: f5c87774ca21338499c5bcab4f98b5a8, type: 2}
+  firstPageFontSize: 52
   cutsceneMuffle: {fileID: 898176406}
 --- !u!4 &2037779542
 Transform:

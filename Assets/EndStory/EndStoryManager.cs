@@ -34,6 +34,14 @@ public class EndStoryManager : MonoBehaviour
     public RectTransform imageViewport;
     public float shrinkDuration = 2f;
 
+    [Header("First Page Font Settings")]
+    public TMP_FontAsset firstPageFont;
+    public float firstPageFontSize = 40f;
+
+    private TMP_FontAsset originalFont;
+    private float originalFontSize;
+    private TextAlignmentOptions originalAlignment;
+
     public event Action Finished;
 
     private int currentPage = 0;
@@ -87,6 +95,10 @@ public class EndStoryManager : MonoBehaviour
             pageAnimationImage.enabled = false;
             pageAnimationImage.gameObject.SetActive(false);
         }
+
+        originalFont = rightPageText.font;
+        originalFontSize = rightPageText.fontSize;
+        originalAlignment = rightPageText.alignment;
 
         SetupPage();
 
@@ -149,6 +161,19 @@ public class EndStoryManager : MonoBehaviour
             string.Join("\n\n", sentences);
 
         rightPageText.maxVisibleCharacters = 0;
+        if (currentPage == 0)
+        {
+            if (firstPageFont != null)
+                rightPageText.font = firstPageFont;
+            rightPageText.fontSize = firstPageFontSize;
+            rightPageText.alignment = TextAlignmentOptions.Center;
+        }
+        else
+        {
+            rightPageText.font = originalFont;
+            rightPageText.fontSize = originalFontSize;
+            rightPageText.alignment = originalAlignment;
+        }
 
         if (pageIllustration != null)
         {
