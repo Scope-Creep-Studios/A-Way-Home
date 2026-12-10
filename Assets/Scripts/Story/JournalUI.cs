@@ -123,11 +123,7 @@ public class JournalUI : MonoBehaviour
         ShowItem(
             tieSprite,
             "Tie",
-            "A dark-colored tie, wrinkled from being soaked in the river.\n" +
-            "The style looks a little outdated.\n\n" +
-            "The girl doesn’t really recognize it. Her father rarely wore ties, except for formal occasions she can barely remember.\n\n" +
-            "The ghost, though, stares at it for a long time.\n\n" +
-            "For some reason, he can’t shake the feeling that the knot isn’t tied quite right."
+            "A soaked tie once belonged to a man who lost time spent with his daughter. With the guilt haunting him, he lost his tie too.\n"
         );
     }
 
@@ -136,9 +132,8 @@ public class JournalUI : MonoBehaviour
         ShowItem(
             posterSprite,
             "Missing Person Poster",
-            "A rain-wrinkled missing-child flyer. Layer upon layer of dried paste clings to all four corners.\n\n" +
-            "Beneath the photograph, the girl's name and two contact numbers have been gone over again and again, until the ink has nearly bled through to the other side. At the bottom, one more line has been added in small handwriting—\n\n" +
-            "Please call, no matter the hour."
+            "A poster, searching for a missing child. Beneath the contact numbers, one more line has been added in small, desperate handwriting——\n\n" +
+            "“Please call, no matter the hour.”"
         );
     }
 
