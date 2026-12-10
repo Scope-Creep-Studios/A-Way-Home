@@ -27,8 +27,6 @@ public class AudioController : MonoBehaviour
     }
     void Update()
     {
-        
-        Play(SoundCategory.Music,0);
         audioSource = GetComponent<AudioSource>();
     }
     public bool Play(SoundCategory category,int index)

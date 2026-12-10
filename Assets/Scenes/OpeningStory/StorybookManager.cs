@@ -123,12 +123,9 @@ public class StorybookManager : MonoBehaviour
         {
             storyFinished = true;
 
-            if (cutsceneMuffle != null)
-            {
-                cutsceneMuffle.SetFilter(true, 20);
-            }
-            AudioController.Instance.Stop(SoundCategory.Music);
+            
             SceneManager.LoadScene("Level1Beta");
+            AudioController.Instance.Stop(SoundCategory.Music);
             return;
         }
 
@@ -288,11 +285,9 @@ public class StorybookManager : MonoBehaviour
             storyCanvas == null ||
             pageIllustration.sprite == null)
         {
-            if (cutsceneMuffle != null)
-            {
-                cutsceneMuffle.SetFilter(true, 20);
-            }
 
+
+            AudioController.Instance.Stop(SoundCategory.Music);
             SceneManager.LoadScene("Level1Beta");
             yield break;
         }

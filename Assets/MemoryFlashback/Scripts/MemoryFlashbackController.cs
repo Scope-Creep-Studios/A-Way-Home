@@ -63,6 +63,7 @@ public class MemoryFlashbackController : MonoBehaviour
 
     private void Update()
     {
+        AudioController.Instance.Play(SoundCategory.Music,2);
         if (lines.Count == 0)
             return;
 
