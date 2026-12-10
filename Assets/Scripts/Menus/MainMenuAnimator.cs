@@ -15,7 +15,7 @@ public class MainMenuAnimator : AnimatedEntity
 
     protected override void Update()
     {
-
+        AudioController.Instance.Play(SoundCategory.Music,2);
         SetCycle(AirborneCycle, AirborneFps); 
         AnimationUpdate();
     }

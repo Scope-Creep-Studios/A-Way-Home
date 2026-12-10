@@ -22,11 +22,13 @@ public class AnimatedEntity : MonoBehaviour
     protected virtual void Start()
     {
         AnimationSetup();
+        AudioController.Instance.Stop(SoundCategory.Music);
     }
 
     protected virtual void Update()
     {
         AnimationUpdate();
+        AudioController.Instance.Play(SoundCategory.Music,1);
     }
 
     protected void AnimationSetup()
