@@ -120,6 +120,7 @@ public class MemoryFlashback2Controller : MonoBehaviour
         }
 
         ApplyTextStyle(line);
+        ApplyReadableFontSize();
 
         ApplyPortraitState(momPortrait, line.MomState);
         ApplyPortraitState(dadPortrait, line.DadState);
@@ -233,6 +234,46 @@ public class MemoryFlashback2Controller : MonoBehaviour
                 Debug.LogWarning($"Unknown speaker for text style: {line.Speaker}");
                 break;
         }
+    }
+
+
+    private void ApplyReadableFontSize()
+    {
+        if (dialogueText == null)
+            return;
+
+        // Keep all FB2 dialogue readable.
+        // Prefer large text and never shrink below 38.
+        dialogueText.enableAutoSizing = false;
+
+        float[] candidateSizes = { 46f, 42f, 38f };
+
+        RectTransform rect = dialogueText.rectTransform;
+        float maxWidth = rect.rect.width;
+        float maxHeight = rect.rect.height;
+
+        // Safe fallback if layout has not been calculated yet.
+        if (maxWidth <= 0f || maxHeight <= 0f)
+        {
+            dialogueText.fontSize = 46f;
+            return;
+        }
+
+        foreach (float size in candidateSizes)
+        {
+            dialogueText.fontSize = size;
+
+            Vector2 preferred = dialogueText.GetPreferredValues(
+                dialogueText.text,
+                maxWidth,
+                0f
+            );
+
+            if (preferred.y <= maxHeight)
+                return;
+        }
+
+        dialogueText.fontSize = 38f;
     }
 
     private void ApplyBackground(string background)

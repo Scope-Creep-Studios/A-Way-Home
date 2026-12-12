@@ -1,65 +1,33 @@
-Speaker,DisplayName,Dialogue,Background,GirlState,DadState
-Narration,,"In the darkness beneath the river, an old tie sinks slowly through the water.",BLACK,Hidden,Hidden
-Narration,,"A shaft of light from somewhere above breaks through the surface, catching the tie's faded diagonal stripes.",,Hidden,Hidden
-Narration,,"Then the current begins to reverse. The water draws back the way it came. The soaked fabric slowly dries, and the silt clinging to it vanishes in turn.",,Hidden,Hidden
-Narration,,"By the time the sound of running water has faded completely, a clock begins to tick somewhere in the distance.",,Hidden,Hidden
-Narration,,Once.,,Hidden,Hidden
-Narration,,Then again.,,Hidden,Hidden
-Narration,,The Old House on the Hill — Living Room.,BG01,Dim,Dim
-Narration,,Heavy clouds hang beyond the windows. The rain has yet to fall.,,Dim,Dim
-Narration,,8:41 AM. Nineteen minutes until they are supposed to leave.,,Dim,Dim
-Narration,,"The man is crouched by the entryway, going through the girl's backpack. His canvas sneakers are waiting by the door, their laces loosely tied.",,Dim,Dim
-Narration,,"The girl already has her coat on. She sits on the shoe cabinet with the amusement park map hugged to her chest, one toe tapping steadily against the cabinet door.",,Dim,Dim
-Girl,Girl,"Dad, how much longer? If we don't leave now, we'll miss the first ride on the Ferris wheel!",,Bright,Dim
-Dad,Dad?,Then maybe don't pack half the house. Hmmm... binoculars... and a broken flashlight? What do you need all this for?,,Dim,Bright
-Girl,Girl,"I fixed it ages ago! And we need the binoculars to find our house. We made a deal yesterday, remember? When the Ferris wheel gets all the way to the top, first one to spot our roof wins.",,Bright,Dim
-Girl,Girl,"And this time, no keeping your eyes shut the whole way just because you're scared!",,Bright,Dim
-Narration,,"The man tries the flashlight, looking less than convinced. The bulb flickers twice, then dies.",,Dim,Dim
-Narration,,"Before he can say a word, the girl snatches it back, clutching it to her chest along with the map. A white Ferris wheel car has been circled in red on the page.",,Dim,Dim
-Narration,,The phone on the table starts to buzz.,,Dim,Dim
-Narration,,"He lets the first call go unanswered. When the same name lights up the screen again, the man glances at the girl, then picks up the phone.",,Dim,Dim
-Dad,Dad?,Hello... This morning? But I already took the day off. Bruce is still in the hospital? But the proposal...,,Dim,Bright
-Dad,Dad?,...,,Dim,Bright
-Dad,Dad?,All right. Got it. I'll be there in half an hour.,,Dim,Bright
-Narration,,"When the call ends, the man keeps the darkened phone in his hand and says nothing for a long moment.",,Dim,Dim
-Narration,,The girl falls quiet too. She lowers her head and slowly folds the map along its old creases.,,Dim,Dim
-Dad,Dad?,"Something came up at work. The guy covering for me is still in the hospital. I promise I'll be back before noon. We can go this afternoon instead, okay?",,Dim,Bright
-Girl,Girl,But the forecast says it's going to pour at noon. They shut down the Ferris wheel when the weather gets bad. You were the one who told me that. Did you forget?,,Bright,Dim
-Dad,Dad?,Then... next Sunday? This time we'll leave at eight-thirty. I—,,Dim,Bright
-Girl,Girl,You said that last Sunday too.,,Bright,Dim
-Narration,,"The man looks out the window. The rain has yet to fall, but so little daylight remains that the glass can barely hold a reflection.",,Dim,Dim
-Narration,,"Every excuse he had ready rises to his lips. One by one, he swallows them back.",,Dim,Dim
-Narration,,The girl folds the map again. The car circled in red disappears into the fold.,,Dim,Dim
-Dad,Dad?,"...I'm sorry. I really am. This one's my fault. When I get back, I'll find a way to make it up to you, okay?",,Dim,Bright
-Dad,Dad?,"For now, I need to find that stupid tie.",,Dim,Bright
-Narration,,The Old House on the Hill — Bedroom.,BG02,Dim,Dim
-Narration,,The half-open wardrobe cuts off part of the dim daylight coming through the window.,,Dim,Dim
-Narration,,The gray sweater has been laid back on the bed. The man changes into a white shirt and digs the rarely worn tie out from the bottom of the wardrobe.,,Dim,Dim
-Narration,,"Its style is a little dated, and a stubborn crease runs across the fabric from having been folded away for so long.",,Dim,Dim
-Narration,,"He tries twice, but the knot still hangs loose and shapeless. The girl watches from the doorway for a long while. At last, she walks over and takes both ends of the tie from him.",,Dim,Dim
-Girl,Girl,The wide end goes on top. Then around the back. Mom's shown you this a million times.,,Bright,Dim
-Dad,Dad?,She has. I'm just terrible at remembering it.,,Dim,Bright
-Girl,Girl,You never forget anything for work.,,Bright,Dim
-Narration,,The man opens his mouth to defend himself. But every answer he can think of only makes the girl sound more right.,,Dim,Dim
-Narration,,"The man bends down and lets her tie it for him. Her hands are still small, halfway through, she loops the fabric the wrong way and has to pull it apart and start again.",,Dim,Dim
-Narration,,"When she finally slides the knot up to his throat, she tugs a little too hard and makes him cough.",,Dim,Dim
-Narration,,A joke rises to his lips. Then he sees the girl's mouth drawn into a tight line and swallows it back.,,Dim,Dim
-Girl,Girl,It's still crooked. Don't move. I'll tie it again.,,Bright,Dim
-Dad,Dad?,There's no time. No one else will be able to tell.,,Dim,Bright
-Girl,Girl,I can.,,Bright,Dim
-Dad,Dad?,"It's fine. Just leave it. Every time I see, it'll remind me I still owe you a ride on Ferris wheel.",,Dim,Bright
-Narration,,The Old House on the Hill — Entryway.,BG03,Dim,Dim
-Narration,,The rain has begun.,,Dim,Dim
-Narration,,The man slips on his dress shoes and picks up his briefcase. Then he reaches over and straightens the strap of the girl's backpack where it has folded over.,,Dim,Dim
-Dad,Dad?,"Mom should be back from the grocery store in town soon. Go upstairs and wait for her, all right?",,Dim,Bright
-Dad,Dad?,"The rain's getting worse, so don't go outside by yourself. Promise me.",,Dim,Bright
-Girl,Girl,...I know.,,Bright,Dim
-Dad,Dad?,I'll try to be back by noon. Wait for me.,,Dim,Bright
-Narration,,"The man turns and walks out into the rain. Just as the door is about to close, the narrow end of his tie slips free from behind the knot.",,Dim,Dim
-Narration,,The knot was crooked to begin with. Now it sits a little farther off-center.,,Dim,Dim
-Narration,,The girl sees it. She almost calls him back. But she is still angry.,,Dim,Dim
-Narration,,"While she hesitates, the door swings shut. As the gap narrows to nothing, her parted lips close with it.",,Dim,Dim
-Narration,,"At exactly nine, the minute hand reaches the final mark on the clock face.",,Dim,Dim
-Narration,,"By the door, only the sneakers that were meant to leave with him are still waiting.",,Dim,Dim
-SpecialNarration,,IT WASN'T YOUR FAULT,BLACK,Hidden,Hidden
-SpecialNarration,,YOU DON'T BELONG HERE,BLACK,Hidden,Hidden
+﻿Speaker,DisplayName,Dialogue,Background,GirlState,DadState,MomState
+Narration,,The sheen of the dark blue tie softly catches the light from above the trees.,BLACK,Hidden,Hidden,Hidden
+Narration,,Each strand woven within the cloth feels captivatingly familiar…,,Hidden,Hidden,Hidden
+Narration,,Where have I seen this before?,,Hidden,Hidden,Hidden
+Background,,The Old House on the Hill — Bedroom.,BG02,Hidden,Hidden,Hidden
+Narration,,"The man clutches the tie, taking it out from the bottom of the wardrobe.",,Hidden,Dim,Hidden
+Narration,,"He notices the woman watching, leaning with her arms crossed on the doorway.",,Hidden,Dim,Dim
+Man,Man,Is she still sulking in her room?,,Hidden,Bright,Dim
+Woman,Woman,You promised her you’d ride the ferris wheel together today.,,Hidden,Dim,Bright
+Woman,Woman,She was looking forward to it all week.,,Hidden,Dim,Bright
+Woman,Woman,"Of course, she’s disappointed.",,Hidden,Dim,Bright
+Narration,,"Absent-mindedly, he tries twice to knot the tie around the collar, but it hangs loose and shapeless.",,Hidden,Dim,Dim
+Man,Man,"They need me at work but I'll be back before noon. I’ll make it up to her then, okay?",,Hidden,Bright,Dim
+Woman,Woman,She’s the one you should be telling that to.,,Hidden,Dim,Bright
+Woman,Woman,… and didn’t you make that same excuse when they called you in for work last week?,,Hidden,Dim,Bright
+Woman,Woman,She just wants to spend time with her Dad.,,Hidden,Dim,Bright
+Man,Man,"I know, I know.",,Hidden,Bright,Dim
+Man,Man,"I want to spend time with her too, but…",,Hidden,Bright,Dim
+Narration,,"He sighs and gives up on properly fastening the tie, grabbing his coat and briefcase.",,Hidden,Dim,Dim
+Man,Man,"We’ll talk about this later, I promise.",,Hidden,Bright,Dim
+Narration,,He kisses his wife on the cheek and heads out the bedroom door.,,Hidden,Dim,Dim
+Narration,,The Old House on the Hill — Entryway.,BG03,Hidden,Dim,Hidden
+Narration,,The rain has begun.,,Hidden,Dim,Hidden
+Narration,,The man slips on his shoes and coat peering at the rain pattering against the window.,,Hidden,Dim,Hidden
+Girl,Girl,… Your tie looks weird.,,Bright,Dim,Hidden
+Narration,,A small voice comes from the top of the stairs.,,Dim,Dim,Hidden
+Narration,,"The girl stands there, upset.",,Dim,Dim,Hidden
+Man,Man,It’s a reminder I still owe you a ride on the Ferris wheel.,,Dim,Bright,Hidden
+Man,Man,"Wait for me, okay?",,Dim,Bright,Hidden
+Girl,Girl,…,,Bright,Dim,Hidden
+Narration,,The man apologetically turns and walks out into the rain.,,Dim,Dim,Hidden
+Narration,,"Just as the door is about to close, the narrow end of his tie slips free from behind the knot.",,Dim,Dim,Hidden
+Narration,,The knot was crooked to begin with. Now it sits a little farther off-center.,,Dim,Dim,Hidden

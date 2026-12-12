@@ -17,6 +17,7 @@ public class MemoryFlashbackController : MonoBehaviour
     [Header("Portraits")]
     public Image girlPortrait;
     public Image dadPortrait;
+    public Image momPortrait;
 
     [Header("Background")]
     public Image backgroundImage;
@@ -27,6 +28,7 @@ public class MemoryFlashbackController : MonoBehaviour
     [Header("Fonts")]
     public TMP_FontAsset girlFont;
     public TMP_FontAsset dadFont;
+    public TMP_FontAsset momFont;
     public TMP_FontAsset narrationFont;
 
     public event Action Finished;
@@ -44,6 +46,7 @@ public class MemoryFlashbackController : MonoBehaviour
         public string Background;
         public string GirlState;
         public string DadState;
+        public string MomState;
     }
 
     public MusicMuffler cutsceneMuffle;
@@ -91,7 +94,10 @@ public class MemoryFlashbackController : MonoBehaviour
             if (!finished)
             {
                 finished = true;
-                AudioController.Instance.Stop(SoundCategory.Music);
+                if (AudioController.Instance != null)
+                {
+                    AudioController.Instance.Stop(SoundCategory.Music);
+                }
                 Finished?.Invoke();
             }
 
@@ -120,9 +126,11 @@ public class MemoryFlashbackController : MonoBehaviour
         }
 
         ApplyTextStyle(line);
+        ApplyReadableFontSize();
 
         ApplyPortraitState(girlPortrait, line.GirlState);
         ApplyPortraitState(dadPortrait, line.DadState);
+        ApplyPortraitState(momPortrait, line.MomState);
 
         ApplyBackground(line.Background);
 
@@ -187,6 +195,7 @@ public class MemoryFlashbackController : MonoBehaviour
                 break;
 
             case "Dad":
+            case "Man":
             
                 //sfx listener go here
                 
@@ -208,6 +217,27 @@ public class MemoryFlashbackController : MonoBehaviour
                 nameText.color = Color.white;
                 break;
 
+            case "Mom":
+            case "Woman":
+                if (momFont != null)
+                {
+                    dialogueText.font = momFont;
+                    nameText.font = momFont;
+                }
+                else if (narrationFont != null)
+                {
+                    dialogueText.font = narrationFont;
+                    nameText.font = narrationFont;
+                }
+
+                dialogueText.fontSize = 46f;
+                dialogueText.fontStyle = FontStyles.Normal;
+                dialogueText.color = new Color32(201, 167, 232, 255);
+                nameText.fontStyle = FontStyles.Normal;
+                nameText.color = Color.white;
+                break;
+
+            case "Background":
             case "Narration":
                 if (narrationFont != null)
                 {
@@ -234,6 +264,47 @@ public class MemoryFlashbackController : MonoBehaviour
                 Debug.LogWarning($"Unknown speaker for text style: {line.Speaker}");
                 break;
         }
+    }
+
+
+    private void ApplyReadableFontSize()
+    {
+        if (dialogueText == null)
+            return;
+
+        // Keep text readable: prefer large text, and never shrink below 38.
+        dialogueText.enableAutoSizing = false;
+
+        float[] candidateSizes = { 46f, 42f, 38f };
+
+        RectTransform rect = dialogueText.rectTransform;
+        float maxWidth = rect.rect.width;
+        float maxHeight = rect.rect.height;
+
+        // If Unity has not finished laying out the RectTransform yet,
+        // safely fall back to the largest standard size.
+        if (maxWidth <= 0f || maxHeight <= 0f)
+        {
+            dialogueText.fontSize = 46f;
+            return;
+        }
+
+        foreach (float size in candidateSizes)
+        {
+            dialogueText.fontSize = size;
+
+            Vector2 preferred = dialogueText.GetPreferredValues(
+                dialogueText.text,
+                maxWidth,
+                0f
+            );
+
+            if (preferred.y <= maxHeight)
+                return;
+        }
+
+        // Never make dialogue smaller than this.
+        dialogueText.fontSize = 38f;
     }
 
     private void ApplyBackground(string background)
@@ -294,7 +365,7 @@ public class MemoryFlashbackController : MonoBehaviour
 
             List<string> columns = ParseCSVLine(rows[i]);
 
-            if (columns.Count < 6)
+            if (columns.Count < 7)
             {
                 Debug.LogWarning($"Skipping invalid CSV row {i + 1}: {rows[i]}");
                 continue;
@@ -307,7 +378,8 @@ public class MemoryFlashbackController : MonoBehaviour
                 Dialogue = columns[2].Trim(),
                 Background = columns[3].Trim(),
                 GirlState = columns[4].Trim(),
-                DadState = columns[5].Trim()
+                DadState = columns[5].Trim(),
+                MomState = columns[6].Trim()
             };
 
             lines.Add(line);

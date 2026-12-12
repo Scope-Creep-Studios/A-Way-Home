@@ -163,6 +163,18 @@ public class MemoryFlashbackBridge : MonoBehaviour
         if (!sawFinalLine)
             return;
 
+        // Flashback 1 has no post-flashback collectible dialogue.
+        // Let the player actually see the final tie line, then wait for
+        // NarrativeUI to close normally on the next E press before starting
+        // the flashback. Flashback 2 and 3 keep their existing immediate
+        // trigger behavior because their post-flashback dialogue must remain.
+        if (flashbackNum == 1f &&
+            narrativeUI.narrativeBox != null &&
+            narrativeUI.narrativeBox.activeSelf)
+        {
+            return;
+        }
+
         GameObject prefab =
             Resources.Load<GameObject>(PrefabResourcePath);
 
