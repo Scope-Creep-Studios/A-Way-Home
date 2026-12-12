@@ -42070,7 +42070,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   Level2SceneName: Level1Beta
-  FinalDialogueText: AAAAAAAH!!!
+  FinalDialogueText: "Do you ever listen, you little... Hey, don't\u2014"
   PrefabResourcePath: MemoryFlashbackRoot
   flashbackNum: 1
 --- !u!114 &403616703

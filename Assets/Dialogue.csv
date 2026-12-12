@@ -1,24 +1,12 @@
 Type,Name,State,Speaker,Dialogue
-Item,Collectible1,Level1,Girl,A tie? It's completely soaked!
-Item,Collectible1,Level1,Girl,Dad had one like this...I think.
-Item,Collectible1,Level1,Ghost,......
-Item,Collectible1,Level1,Ghost,That knot's wrong.
-Item,Collectible1,Level1,Girl,What?
-Item,Collectible1,Level1,Ghost,The knot.
-Item,Collectible1,Level1,Ghost,This part should go underneath.
-Item,Collectible1,Level1,Girl,Wait...You know how to tie one?
-Item,Collectible1,Level1,Ghost,Apparently.
-Item,Collectible1,Level1,Girl,Huh?
-Item,Collectible1,Level1,Girl,Since when do cats know how to tie a tie?!
-Item,Collectible1,Level1,Ghost,I don't.
-Item,Collectible1,Level1,Ghost,I just do.
-Item,Collectible1,Level1,Girl,...Weirdo.
-Item,Collectible1,Level1,Ghost,Wait... what's...
-,,,,
-Item,Collectible1,Level1,Ghost,AAAAAAAH!!!
-Item,Collectible1,Level1,Girl,Hey! Calm down! Did you see something?
-Item,Collectible1,Level1,Girl,You were staring off into space for ages. I kept calling you, but you wouldn't answer.
-Item,Collectible1,Level1,Ghost,Mm... It was nothing. I can't make much sense of it myself. For now, we need to keep moving. Let's go.
+Item,Collectible1,Level1,Girl,A tie? It's soaked through!
+Item,Collectible1,Level1,Girl,Put your head down. I wanna see how it looks on you.
+Item,Collectible1,Level1,Ghost,Hey! It's still dripping! I'm not wearing that thing.
+Item,Collectible1,Level1,Girl,It's not like you have to lick it. Just let me put it on. You'll look like a cat who reads the paper.
+Item,Collectible1,Level1,Ghost,...Is that supposed to be a compliment?
+Item,Collectible1,Level1,Girl,Of course it is. C'mon, down a little.
+Item,Collectible1,Level1,Ghost,Do you ever listen, you little... Hey, don't—
+
 Door,Door1,MissingKey,Girl,I must've missed something.
 Door,Door1,MissingKey,Girl,Maybe I should look around again.
 
@@ -121,14 +109,12 @@ Item,CollectibleCat,Level1,Ghost,Do I? How odd. I'm already dead. You'd think be
 Item,CollectibleCat,Level1,Girl,...You can talk?
 Item,CollectibleCat,Level1,Ghost,I just told you I'm dead, and somehow the talking cat is what surprises you?
 Item,CollectibleCat,Level1,Girl,I've never met a ghost before, either. But a talking cat has to be rarer, right?
-Item,CollectibleCat,Level1,Ghost,Most humans your size would have run the moment they saw me. Aren't you afraid?
+Item,CollectibleCat,Level1,Ghost,Most little humans take one look at a ghost and run. Aren't you afraid?
 Item,CollectibleCat,Level1,Girl,You can barely keep your eyes open. What could you possibly do to me? Besides, I've always wanted a cat. Mom and Dad would love one as smart as you.
 Item,CollectibleCat,Level1,Ghost,...Wait. When did you start deciding where I'm going to live?
-Item,CollectibleCat,Level1,Girl,My home is at the top of the hill, and there's plenty of room. My mom's a great cook, too. 
-Item,CollectibleCat,Level1,Girl,Come home with me. You can stay wherever you want. We'll take good care of you.
+Item,CollectibleCat,Level1,Girl,My home is at the top of the hill, and there's plenty of room. My mom's a great cook, too. Come home with me. You can stay wherever you want. We'll take good care of you.
 Item,CollectibleCat,Level1,Ghost,Unfortunately, the dead don't need to eat. And I have no intention of becoming your little pet. But a friend? That I might consider.
 Item,CollectibleCat,Level1,Girl,Then it's settled! Friends help friends get home, right? I was swept all the way down here, so if we follow the river upstream, it should lead me home.
 Item,CollectibleCat,Level1,Ghost,"Should"?
 Item,CollectibleCat,Level1,Girl,Probably? I guess.
 Item,CollectibleCat,Level1,Ghost,Eh... Never mind. If I leave you to wander these woods alone, I doubt you'd even make it to the next fork. I suppose I'd better go with you...at least for a while.
-
