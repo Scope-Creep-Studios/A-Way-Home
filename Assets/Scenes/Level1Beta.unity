@@ -41947,6 +41947,7 @@ GameObject:
   - component: {fileID: 403616702}
   - component: {fileID: 403616703}
   - component: {fileID: 403616704}
+  - component: {fileID: 403616705}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -42028,7 +42029,7 @@ MonoBehaviour:
   pauseMenu: {fileID: 1157972328}
   pauseButton: {fileID: 285635981}
   settingsMenu: {fileID: 1478701462}
-  pauseMuffle: {fileID: 1693431139}
+  pauseMuffle: {fileID: 0}
 --- !u!114 &403616700
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -42122,6 +42123,19 @@ MonoBehaviour:
   _highlightPulse: 0.15
   _pulseSpeed: 4
   _fadeSpeed: 8
+--- !u!114 &403616705
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 403616696}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 16cc5c7c395d476498716ff94f1f1c2a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  index: 1
 --- !u!1 &413640610
 GameObject:
   m_ObjectHideFlags: 0
@@ -42790,7 +42804,7 @@ PrefabInstance:
     - target: {fileID: 8832553692280162155, guid: f0c2700bcb46dcb43ba12fa201f82b24, type: 3}
       propertyPath: CheckPointMuffle
       value: 
-      objectReference: {fileID: 1693431139}
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -42956,7 +42970,7 @@ PrefabInstance:
     - target: {fileID: 8832553692280162155, guid: f0c2700bcb46dcb43ba12fa201f82b24, type: 3}
       propertyPath: CheckPointMuffle
       value: 
-      objectReference: {fileID: 1693431139}
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -44359,7 +44373,7 @@ PrefabInstance:
     - target: {fileID: 8832553692280162155, guid: f0c2700bcb46dcb43ba12fa201f82b24, type: 3}
       propertyPath: CheckPointMuffle
       value: 
-      objectReference: {fileID: 1693431139}
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -49297,7 +49311,7 @@ PrefabInstance:
     - target: {fileID: 8832553692280162155, guid: f0c2700bcb46dcb43ba12fa201f82b24, type: 3}
       propertyPath: CheckPointMuffle
       value: 
-      objectReference: {fileID: 1693431139}
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -50164,7 +50178,7 @@ MonoBehaviour:
   ghost: {fileID: 880117461}
   GirlFont: {fileID: 11400000, guid: f5c87774ca21338499c5bcab4f98b5a8, type: 2}
   GhostFont: {fileID: 11400000, guid: f5c87774ca21338499c5bcab4f98b5a8, type: 2}
-  dialogueMuffler: {fileID: 1693431139}
+  dialogueMuffler: {fileID: 0}
   darknessArea: {fileID: 0}
 --- !u!114 &1636167365
 MonoBehaviour:
@@ -50736,95 +50750,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a7fdb38aafa906340ac3439a8903028a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!1001 &1693431138
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 5880018649216272397, guid: 535559ffc81ea7749b130032bcaba43f, type: 3}
-      propertyPath: audioController
-      value: 
-      objectReference: {fileID: 1693431140}
-    - target: {fileID: 6100821427726327579, guid: 535559ffc81ea7749b130032bcaba43f, type: 3}
-      propertyPath: m_Volume
-      value: 0.7
-      objectReference: {fileID: 0}
-    - target: {fileID: 6295976528818532304, guid: 535559ffc81ea7749b130032bcaba43f, type: 3}
-      propertyPath: smoothTime
-      value: 0.3
-      objectReference: {fileID: 0}
-    - target: {fileID: 7052928728297398897, guid: 535559ffc81ea7749b130032bcaba43f, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7052928728297398897, guid: 535559ffc81ea7749b130032bcaba43f, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7052928728297398897, guid: 535559ffc81ea7749b130032bcaba43f, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7052928728297398897, guid: 535559ffc81ea7749b130032bcaba43f, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 7052928728297398897, guid: 535559ffc81ea7749b130032bcaba43f, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7052928728297398897, guid: 535559ffc81ea7749b130032bcaba43f, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7052928728297398897, guid: 535559ffc81ea7749b130032bcaba43f, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7052928728297398897, guid: 535559ffc81ea7749b130032bcaba43f, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7052928728297398897, guid: 535559ffc81ea7749b130032bcaba43f, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7052928728297398897, guid: 535559ffc81ea7749b130032bcaba43f, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8438090608414909058, guid: 535559ffc81ea7749b130032bcaba43f, type: 3}
-      propertyPath: m_Name
-      value: AudioController
-      objectReference: {fileID: 0}
-    - target: {fileID: 8790784968804400291, guid: 535559ffc81ea7749b130032bcaba43f, type: 3}
-      propertyPath: clips.Array.data[0]
-      value: 
-      objectReference: {fileID: 8300000, guid: 2c549f701da98d947925293b737f27b3, type: 3}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 535559ffc81ea7749b130032bcaba43f, type: 3}
---- !u!114 &1693431139 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 6295976528818532304, guid: 535559ffc81ea7749b130032bcaba43f, type: 3}
-  m_PrefabInstance: {fileID: 1693431138}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: acaff365423ffa94c8e7751e646b0d91, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
---- !u!1 &1693431140 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 8438090608414909058, guid: 535559ffc81ea7749b130032bcaba43f, type: 3}
-  m_PrefabInstance: {fileID: 1693431138}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1705600889
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -50954,7 +50879,7 @@ PrefabInstance:
     - target: {fileID: 8832553692280162155, guid: f0c2700bcb46dcb43ba12fa201f82b24, type: 3}
       propertyPath: CheckPointMuffle
       value: 
-      objectReference: {fileID: 1693431139}
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -53411,7 +53336,7 @@ PrefabInstance:
     - target: {fileID: 8832553692280162155, guid: f0c2700bcb46dcb43ba12fa201f82b24, type: 3}
       propertyPath: CheckPointMuffle
       value: 
-      objectReference: {fileID: 1693431139}
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -54510,7 +54435,7 @@ PrefabInstance:
     - target: {fileID: 932981757572428448, guid: 280c2ee30b1008344b5a10a889d1c331, type: 3}
       propertyPath: doorMuffler
       value: 
-      objectReference: {fileID: 1693431139}
+      objectReference: {fileID: 0}
     - target: {fileID: 932981757572428448, guid: 280c2ee30b1008344b5a10a889d1c331, type: 3}
       propertyPath: narrativeUI
       value: 
@@ -54662,7 +54587,7 @@ PrefabInstance:
     - target: {fileID: 8832553692280162155, guid: f0c2700bcb46dcb43ba12fa201f82b24, type: 3}
       propertyPath: CheckPointMuffle
       value: 
-      objectReference: {fileID: 1693431139}
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -54898,7 +54823,6 @@ SceneRoots:
   - {fileID: 780993954}
   - {fileID: 87930986}
   - {fileID: 916038312}
-  - {fileID: 1693431138}
   - {fileID: 511662860}
   - {fileID: 2064616807}
   - {fileID: 1655979674}

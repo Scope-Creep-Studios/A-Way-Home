@@ -51,6 +51,8 @@ public class MemoryFlashback2Controller : MonoBehaviour
 
     private void Start()
     {
+         AudioController.Instance.Stop(SoundCategory.Music);
+
         LoadCSV();
 
         if (lines.Count == 0)
@@ -65,6 +67,9 @@ public class MemoryFlashback2Controller : MonoBehaviour
 
     private void Update()
     {
+        
+        AudioController.Instance.muffle(false,20000);
+        AudioController.Instance.Play(SoundCategory.Music,2);
         if (lines.Count == 0)
             return;
 

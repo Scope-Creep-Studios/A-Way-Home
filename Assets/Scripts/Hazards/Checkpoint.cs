@@ -27,14 +27,14 @@ public class Checkpoint : MonoBehaviour
     {
         ShowLit(true);
         
-        CheckPointMuffle.SetFilter(true,800);
+        AudioController.Instance.muffle(true,800);
         Invoke(nameof(UnMuffle),2.0f);
         AudioController.Instance.Play(SoundCategory.Checkpoint,0);
     }
 
     private void UnMuffle()
     {
-        CheckPointMuffle.SetFilter(false,20000);
+        AudioController.Instance.muffle(false,800);
     }
     public void Deactivate() => ShowLit(false);
 

@@ -65,7 +65,7 @@ public class EndStoryManager : MonoBehaviour
     {
         if (AudioController.Instance != null)
         {
-            AudioController.Instance.Play(SoundCategory.Music, 0);
+            AudioController.Instance.Play(SoundCategory.Music, 1);
         }
 
         if (rightPageText == null ||
