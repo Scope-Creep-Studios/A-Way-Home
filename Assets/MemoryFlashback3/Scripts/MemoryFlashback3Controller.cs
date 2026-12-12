@@ -52,6 +52,7 @@ public class MemoryFlashback3Controller : MonoBehaviour
     public MusicMuffler cutsceneMuffle;
     private void Start()
     {
+        AudioController.Instance.Stop(SoundCategory.Music);
         LoadCSV();
 
         if (lines.Count == 0)
@@ -66,6 +67,8 @@ public class MemoryFlashback3Controller : MonoBehaviour
 
     private void Update()
     {
+        AudioController.Instance.muffle(false,20000);
+        AudioController.Instance.Play(SoundCategory.Music,2);
         if (lines.Count == 0 || !inputEnabled)
             return;
 

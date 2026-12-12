@@ -15,7 +15,6 @@ public class MainMenuAnimator : AnimatedEntity
 
     protected override void Update()
     {
-
         SetCycle(AirborneCycle, AirborneFps); 
         AnimationUpdate();
     }

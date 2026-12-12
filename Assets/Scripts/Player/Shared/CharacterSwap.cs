@@ -364,6 +364,8 @@ public class CharacterSwap : MonoBehaviour
 
     private void ReturnGhostToGirl(Vector2 from)
     {
+        
+        AudioController.Instance.ForcePlay(SoundCategory.Ghost,1);
         _ghost.Enter(CharState.Travelling);
         _inTransit = true;
 
@@ -504,7 +506,6 @@ public class CharacterSwap : MonoBehaviour
     private void SwapBackToGirl()
     {
         GiveControlTo(_girl);
-        AudioController.Instance.ForcePlay(SoundCategory.Ghost,1);
         ReturnGhostToGirl(_ghost.transform.position);
     }
 

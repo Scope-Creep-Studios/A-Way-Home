@@ -90,6 +90,9 @@ public class StorybookManager : MonoBehaviour
 
         SetupPage();
         StartCoroutine(ShowFirstPage());
+        AudioController.Instance.Stop(SoundCategory.Music);
+        
+        AudioController.Instance.Play(SoundCategory.Music,0);
     }
 
     void Update()
@@ -111,6 +114,7 @@ public class StorybookManager : MonoBehaviour
         }
         else
         {
+            
             currentSentence++;
 
             if (currentSentence < sentences.Length)
@@ -127,16 +131,14 @@ public class StorybookManager : MonoBehaviour
 
     void SetupPage()
     {
+        
         if (currentPage >= storyPages.Length)
         {
             storyFinished = true;
 
-            if (cutsceneMuffle != null)
-            {
-                cutsceneMuffle.SetFilter(true, 20);
-            }
-            AudioController.Instance.Stop(SoundCategory.Music);
+            
             SceneManager.LoadScene("Level1Beta");
+            AudioController.Instance.Stop(SoundCategory.Music);
             return;
         }
 
@@ -221,6 +223,7 @@ public class StorybookManager : MonoBehaviour
 
         pageAnimationImage.gameObject.SetActive(true);
         pageAnimationImage.enabled = true;
+        AudioController.Instance.Play(SoundCategory.Music,0);
 
         float frameDuration =
             1f / Mathf.Max(animationFPS, 0.01f);
@@ -313,11 +316,9 @@ public class StorybookManager : MonoBehaviour
             storyCanvas == null ||
             pageIllustration.sprite == null)
         {
-            if (cutsceneMuffle != null)
-            {
-                cutsceneMuffle.SetFilter(true, 20);
-            }
 
+
+            AudioController.Instance.Stop(SoundCategory.Music);
             SceneManager.LoadScene("Level1Beta");
             yield break;
         }
@@ -362,7 +363,7 @@ public class StorybookManager : MonoBehaviour
             {
                 cutsceneMuffle.SetFilter(true, 20);
             }
-
+            
             SceneManager.LoadScene("Level1Beta");
             yield break;
         }

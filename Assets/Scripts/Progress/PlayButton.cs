@@ -11,8 +11,7 @@ public class PlayButton : MonoBehaviour
 
     public void StartGame() {
         AudioController.Instance.Play(SoundCategory.Interactable,0);
-        AudioController.Instance.Stop(SoundCategory.Music);
-        cutsceneMuffle.SetFilter(true,20);
+        //cutsceneMuffle.SetFilter(true,20);
         SceneManager.LoadScene(nextSceneName);
     }
 }

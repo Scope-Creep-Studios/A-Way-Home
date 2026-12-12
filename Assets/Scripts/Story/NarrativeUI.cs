@@ -63,7 +63,8 @@ public class NarrativeUI : MonoBehaviour
         lines = newLines;
         currentLine = 0;
 
-        dialogueMuffler.SetFilter(true,1000);
+        
+        AudioController.Instance.muffle(true,1000);
         // Disable player control during dialogue
         if (girlController != null)
         {
@@ -168,7 +169,7 @@ public class NarrativeUI : MonoBehaviour
 
             if (currentLine >= lines.Length)
             {                
-                dialogueMuffler.SetFilter(false,1000);
+            AudioController.Instance.muffle(false,600);
                 // Close dialogue
                 if (darknessArea != null &&
                     lines[0].Type == "Narrative" &&

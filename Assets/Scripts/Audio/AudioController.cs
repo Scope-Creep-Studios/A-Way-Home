@@ -11,6 +11,8 @@ public class AudioController : MonoBehaviour
 
     [SerializeField] private SoundGroup[] soundGroups;
     private Dictionary<SoundCategory, SoundGroup> groups =new();
+
+    public MusicMuffler musicMuffler;
     private void Awake()
     {
         _instance=this;
@@ -27,8 +29,6 @@ public class AudioController : MonoBehaviour
     }
     void Update()
     {
-        
-        Play(SoundCategory.Music,0);
         audioSource = GetComponent<AudioSource>();
     }
     public bool Play(SoundCategory category,int index)
@@ -62,6 +62,10 @@ public class AudioController : MonoBehaviour
         public void Unmute(SoundCategory category)
         {
         groups[category].UnmuteSelf();
+        }
+        public void muffle(bool on, float closedFreq)
+        {
+            musicMuffler.SetFilter(on,closedFreq);
         }
     }
 
