@@ -37,6 +37,8 @@ public class StorybookManager : MonoBehaviour
     public float initialZoom = 2f;
     public float textFadeDuration = 0.5f;
     public float revealDuration = 2f;
+    public TMP_FontAsset finalPageFont;
+    public float finalPageFontSize = 32f;
 
     private int currentPage = 0;
     private int currentSentence = 0;
@@ -50,6 +52,9 @@ public class StorybookManager : MonoBehaviour
     private bool storyFinished = false;
 
     private Vector3 originalImageScale;
+    private TMP_FontAsset originalFont;
+    private float originalFontSize;
+    private TextAlignmentOptions originalAlignment;
 
     public MusicMuffler cutsceneMuffle;
 
@@ -79,6 +84,9 @@ public class StorybookManager : MonoBehaviour
         {
             pageAnimationImage.gameObject.SetActive(false);
         }
+        originalFont = rightPageText.font;
+        originalFontSize = rightPageText.fontSize;
+        originalAlignment = rightPageText.alignment;
 
         SetupPage();
         StartCoroutine(ShowFirstPage());
@@ -148,6 +156,21 @@ public class StorybookManager : MonoBehaviour
 
         bool isFinalPage =
             currentPage == storyPages.Length - 1;
+
+        if (isFinalPage)
+        {
+            if (finalPageFont != null)
+                rightPageText.font = finalPageFont;
+
+            rightPageText.fontSize = finalPageFontSize;
+            rightPageText.alignment = TextAlignmentOptions.Center;
+        }
+        else
+        {
+            rightPageText.font = originalFont;
+            rightPageText.fontSize = originalFontSize;
+            rightPageText.alignment = originalAlignment;
+        }
 
         if (pageImages != null &&
             currentPage < pageImages.Length &&
