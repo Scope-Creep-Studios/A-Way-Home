@@ -74,7 +74,7 @@ public class Door : MonoBehaviour
 
             if (gameManager != null && gameManager.hasCollectible)
             {
-                doorMuffler.SetFilter(true, 20);
+                AudioController.Instance.muffle(true,20);
                 AudioController.Instance.Play(SoundCategory.Interactable,0);
                 
                 if (LevelFader.Instance != null){
@@ -85,6 +85,7 @@ public class Door : MonoBehaviour
                 else{
                     SceneManager.LoadScene(nextSceneName);
                     AudioController.Instance.Stop(SoundCategory.Music);
+                    AudioController.Instance.muffle(false,20);
                 }
             }
             else if(!seenDialogue)

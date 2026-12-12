@@ -853,6 +853,7 @@ GameObject:
   - component: {fileID: 1555757388}
   - component: {fileID: 1555757387}
   - component: {fileID: 1555757386}
+  - component: {fileID: 1555757389}
   m_Layer: 0
   m_Name: title1
   m_TagString: Untagged
@@ -957,6 +958,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1555757389
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1555757385}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 16cc5c7c395d476498716ff94f1f1c2a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  index: 2
 --- !u!1001 &1658997743
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -976,14 +990,26 @@ PrefabInstance:
     - target: {fileID: 273037622861747836, guid: 535559ffc81ea7749b130032bcaba43f, type: 3}
       propertyPath: clips.Array.data[1]
       value: 
-      objectReference: {fileID: 8300000, guid: 954520e7cd95a3b40af658e097ddfc2d, type: 3}
+      objectReference: {fileID: 8300000, guid: 27a4a7ce28b61fb439f94bb5e6294c10, type: 3}
     - target: {fileID: 273037622861747836, guid: 535559ffc81ea7749b130032bcaba43f, type: 3}
       propertyPath: clips.Array.data[2]
       value: 
       objectReference: {fileID: 8300000, guid: 893d786502363d944901956af919ed75, type: 3}
+    - target: {fileID: 1610092614474141198, guid: 535559ffc81ea7749b130032bcaba43f, type: 3}
+      propertyPath: m_Volume
+      value: 0.25
+      objectReference: {fileID: 0}
     - target: {fileID: 5386746397424801130, guid: 535559ffc81ea7749b130032bcaba43f, type: 3}
       propertyPath: m_Volume
       value: 0.305
+      objectReference: {fileID: 0}
+    - target: {fileID: 5880018649216272397, guid: 535559ffc81ea7749b130032bcaba43f, type: 3}
+      propertyPath: musicMuffler
+      value: 
+      objectReference: {fileID: 1452410652}
+    - target: {fileID: 6100821427726327579, guid: 535559ffc81ea7749b130032bcaba43f, type: 3}
+      propertyPath: m_Volume
+      value: 0.7
       objectReference: {fileID: 0}
     - target: {fileID: 7052928728297398897, guid: 535559ffc81ea7749b130032bcaba43f, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1032,7 +1058,7 @@ PrefabInstance:
     - target: {fileID: 8790784968804400291, guid: 535559ffc81ea7749b130032bcaba43f, type: 3}
       propertyPath: clips.Array.data[0]
       value: 
-      objectReference: {fileID: 8300000, guid: 10efa2802c6589d4a8d773bc328c6c56, type: 3}
+      objectReference: {fileID: 8300000, guid: 2c549f701da98d947925293b737f27b3, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

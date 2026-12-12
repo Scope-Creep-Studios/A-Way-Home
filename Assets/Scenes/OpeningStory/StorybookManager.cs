@@ -201,7 +201,7 @@ public class StorybookManager : MonoBehaviour
         pageAnimationImage.gameObject.SetActive(true);
         pageAnimationImage.enabled = true;
         AudioController.Instance.Play(SoundCategory.Music,0);
-        
+
         float frameDuration =
             1f / Mathf.Max(animationFPS, 0.01f);
 
