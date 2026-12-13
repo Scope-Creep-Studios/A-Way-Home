@@ -13,5 +13,6 @@ public enum SoundCategory
     Checkpoint,
     Interactable,
     GirlDialogue,
-    DadDialogue
+    DadDialogue,
+    MomDialogue
 }

@@ -93,6 +93,11 @@ public class MemoryFlashback3Controller : MonoBehaviour
             {
                 finished = true;
                 Debug.Log("Memory flashback 3 finished.");
+                if (AudioController.Instance != null)
+                {
+                    AudioController.Instance.Stop(SoundCategory.Music);
+                    AudioController.Instance.Play(SoundCategory.Music,1);
+                }
                 Finished?.Invoke();
             }
 
@@ -209,6 +214,12 @@ public class MemoryFlashback3Controller : MonoBehaviour
                 break;
 
             case "Mom":
+            
+                if (AudioController.Instance != null)
+                {
+                AudioController.Instance.ForcePlayRandom(SoundCategory.MomDialogue);
+                }
+
                 if (momFont != null)
                 {
                     dialogueText.font = momFont;

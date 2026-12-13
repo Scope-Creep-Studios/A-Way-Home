@@ -99,6 +99,7 @@ public class MemoryFlashbackController : MonoBehaviour
                 if (AudioController.Instance != null)
                 {
                     AudioController.Instance.Stop(SoundCategory.Music);
+                    AudioController.Instance.Play(SoundCategory.Music,1);
                 }
                 Finished?.Invoke();
             }
@@ -221,6 +222,12 @@ public class MemoryFlashbackController : MonoBehaviour
 
             case "Mom":
             case "Woman":
+
+                if (AudioController.Instance != null)
+                {
+                AudioController.Instance.ForcePlayRandom(SoundCategory.MomDialogue);
+                }
+
                 if (momFont != null)
                 {
                     dialogueText.font = momFont;
