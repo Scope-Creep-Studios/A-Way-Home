@@ -34,14 +34,6 @@ public class EndStoryManager : MonoBehaviour
     public RectTransform imageViewport;
     public float shrinkDuration = 2f;
 
-    [Header("First Page Font Settings")]
-    public TMP_FontAsset firstPageFont;
-    public float firstPageFontSize = 40f;
-
-    private TMP_FontAsset originalFont;
-    private float originalFontSize;
-    private TextAlignmentOptions originalAlignment;
-
     public event Action Finished;
 
     private int currentPage = 0;
@@ -59,7 +51,6 @@ public class EndStoryManager : MonoBehaviour
     private Vector2 originalViewportSize;
     private Vector3 originalViewportPosition;
 
-    public MusicMuffler cutsceneMuffle;
 
     void Start()
     {
@@ -96,13 +87,12 @@ public class EndStoryManager : MonoBehaviour
             pageAnimationImage.gameObject.SetActive(false);
         }
 
-        originalFont = rightPageText.font;
-        originalFontSize = rightPageText.fontSize;
-        originalAlignment = rightPageText.alignment;
-
         SetupPage();
 
         StartCoroutine(ShowFirstPage());
+        AudioController.Instance.Stop(SoundCategory.Music);
+        
+        AudioController.Instance.Play(SoundCategory.Music,0);
     }
 
     void Update()
@@ -161,19 +151,6 @@ public class EndStoryManager : MonoBehaviour
             string.Join("\n\n", sentences);
 
         rightPageText.maxVisibleCharacters = 0;
-        if (currentPage == 0)
-        {
-            if (firstPageFont != null)
-                rightPageText.font = firstPageFont;
-            rightPageText.fontSize = firstPageFontSize;
-            rightPageText.alignment = TextAlignmentOptions.Center;
-        }
-        else
-        {
-            rightPageText.font = originalFont;
-            rightPageText.fontSize = originalFontSize;
-            rightPageText.alignment = originalAlignment;
-        }
 
         if (pageIllustration != null)
         {
@@ -336,6 +313,7 @@ public class EndStoryManager : MonoBehaviour
 
         pageAnimationImage.gameObject.SetActive(true);
         pageAnimationImage.enabled = true;
+        AudioController.Instance.Play(SoundCategory.Music,0);
 
         float frameDuration =
             1f / Mathf.Max(animationFPS, 0.01f);
@@ -431,11 +409,6 @@ public class EndStoryManager : MonoBehaviour
         }
 
         storyFinished = true;
-
-        if (cutsceneMuffle != null)
-        {
-            cutsceneMuffle.SetFilter(true, 20);
-        }
 
         Finished?.Invoke();
 
