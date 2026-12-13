@@ -920,7 +920,7 @@ MonoBehaviour:
   rightPageText: {fileID: 599584034}
   pageIllustration: {fileID: 1581665490}
   pageImages:
-  - {fileID: 21300000, guid: 3290b8a101425443681ceba63e99ceb6, type: 3}
+  - {fileID: 21300000, guid: b9b0a133f9246af49a61d801c8dce941, type: 3}
   - {fileID: 21300000, guid: 9929a77d67b9147ffa190a20373fc658, type: 3}
   - {fileID: 21300000, guid: 888595280b8774a8d9c64cfd41ea02ff, type: 3}
   continueIcon: {fileID: 1095323855}
@@ -973,9 +973,6 @@ MonoBehaviour:
   journalPageImage: {fileID: 1573550227}
   imageViewport: {fileID: 874340981}
   shrinkDuration: 2
-  firstPageFont: {fileID: 11400000, guid: f5c87774ca21338499c5bcab4f98b5a8, type: 2}
-  firstPageFontSize: 52
-  cutsceneMuffle: {fileID: 0}
 --- !u!4 &2037779542
 Transform:
   m_ObjectHideFlags: 0

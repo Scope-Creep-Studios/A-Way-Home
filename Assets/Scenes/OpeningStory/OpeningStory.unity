@@ -916,7 +916,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 9929a77d67b9147ffa190a20373fc658, type: 3}
   - {fileID: 21300000, guid: 78f26671659b34802bbce76ccde3373d, type: 3}
   - {fileID: 21300000, guid: 7fa40213b264e4d1e9dab0e2d52b4571, type: 3}
-  - {fileID: 21300000, guid: ef09b1757620540dabbec8e53bad6496, type: 3}
+  - {fileID: 21300000, guid: a27aa7cf4cd6ace4a9c898ef23595785, type: 3}
   pageContentGroup: {fileID: 2118384998}
   softEdgeMaterial: {fileID: 2100000, guid: b24fd7be39c864429b00b7526d513dc1, type: 2}
   continueIcon: {fileID: 1773718961}
@@ -989,6 +989,8 @@ MonoBehaviour:
   initialZoom: 5
   textFadeDuration: 1
   revealDuration: 2
+  finalPageFont: {fileID: 0}
+  finalPageFontSize: 32
   cutsceneMuffle: {fileID: 0}
 --- !u!4 &2037779542
 Transform:
