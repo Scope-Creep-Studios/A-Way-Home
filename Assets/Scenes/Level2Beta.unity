@@ -1304,7 +1304,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: 
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 087e5888cf8ffc9408cb9e0169d39015, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: f5c87774ca21338499c5bcab4f98b5a8, type: 2}
   m_sharedMaterial: {fileID: -2350648821945122580, guid: 087e5888cf8ffc9408cb9e0169d39015, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -1368,7 +1368,7 @@ MonoBehaviour:
   m_margin: {x: 159.99869, y: -22.455956, z: -160.65228, w: -87.61856}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &172676266
@@ -40007,7 +40007,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: 
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 087e5888cf8ffc9408cb9e0169d39015, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: f5c87774ca21338499c5bcab4f98b5a8, type: 2}
   m_sharedMaterial: {fileID: -2350648821945122580, guid: 087e5888cf8ffc9408cb9e0169d39015, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -40071,7 +40071,7 @@ MonoBehaviour:
   m_margin: {x: 146.52505, y: -22.455956, z: -161.88501, w: -81.50566}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &1214325084
@@ -40111,7 +40111,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 4685023328371967439, guid: 378ba5e52439c144f975f23e956ac5a8, type: 3}
       propertyPath: m_LocalScale.x
-      value: -1
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4685023328371967439, guid: 378ba5e52439c144f975f23e956ac5a8, type: 3}
       propertyPath: m_LocalPosition.x
@@ -51854,7 +51854,7 @@ MonoBehaviour:
   girl: {fileID: 1377070452}
   ghost: {fileID: 672514166}
   GirlFont: {fileID: 11400000, guid: f5c87774ca21338499c5bcab4f98b5a8, type: 2}
-  GhostFont: {fileID: 11400000, guid: 15edccb112f95764cb4126b7b186f840, type: 2}
+  GhostFont: {fileID: 11400000, guid: f5c87774ca21338499c5bcab4f98b5a8, type: 2}
   dialogueMuffler: {fileID: 0}
   darknessArea: {fileID: 2032312350}
 --- !u!114 &1636167365
