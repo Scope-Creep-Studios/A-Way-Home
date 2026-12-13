@@ -142,12 +142,9 @@ public class JournalUI : MonoBehaviour
         ShowItem(
             ringSprite,
             "Ring",
-            "Everything once etched into my sight\n\n" +
-            "The longing that once held all of me together\n\n" +
-            "The pure desire that once burned within my heart\n\n" +
-            "The beauty withered long ago\n\n" +
-            "The fierce echo of a life refusing to fade\n\n" +
-            "Undeniable proof that I once lived"
+            "A wedding ring.\n\n" +
+            "Once used to signify a beginning.\n\n" +
+            "now illuminates the end, a way home." 
         );
     }
 
